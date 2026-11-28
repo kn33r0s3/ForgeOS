@@ -1,3 +1,22 @@
+## Current continuation — 2026-11-29 04:50 +0545 — LiveKit M0 preflight and Hami-wide evidence recheck
+
+- ForgeOS main: `f5d80bedf549ce88578e1334630cba0f43768f5b`; code-bearing media SHA: `209b7addd319bbd1061f46f6e34cb3ad82109458`. Exact-head ForgeOS CI 46080226155 passed 11/11 jobs; Go tests/vet/build and Darwin/arm64 + Windows/amd64 cross-builds passed on Go 1.24.0 linux/amd64. Secret scan 46080226209 passed. Independent deploy verifier 46080226191 failed at production content fetch with HTTP 402; production health UNKNOWN.
+- Standalone public hami-media main: `529fe2818dd29db4cc1e5382e6409d4ec56a9844`. It diverges from the ForgeOS embedded copy; Go module paths/versions and main.go blobs differ. The standalone repo recommends itself as canonical but leaves the owner decision open. Do not sync/delete either copy yet.
+- Public hami-media CI 46189649421 fails both test jobs because `TestClusterDWHIPFFmpegEncoderAttempt` cannot find `ffmpeg`; no WHIP offer was created. Prior guidebook evidence says generic Debian FFmpeg may lack the WHIP muxer. Pin a verified WHIP-capable build or record unsupported environment explicitly; do not silently skip.
+- LiveKit upstream tags verified: CLI v2.19.4 → 297b4cc; server v1.13.11 → 385aa40; Go SDK v2.19.0 → 62700ab. The local patched CLI checkout and `receiverStatsRecorder`/SSRC mapping remain inaccessible. No LiveKit service in root Compose; no Docker command; no Cloud or paid infrastructure.
+- **M0–M9 all remain NOT MEASURABLE.** The 1P/2V same-track Pion loopback TEST on code SHA 209b is 1.5 seconds and not LiveKit; no capture-to-render callback or 60-second/300-frame evidence. M1–M9 have no qualifying current LiveKit results. No 19k capacity claim.
+- LiveKit's official self-hosted docs confirm each room must fit one node; Redis distributes rooms, not a single room across SFUs. Published 1P/3,000-subscriber 720p benchmark (c2-standard-16, 92% CPU, 531 MB/s egress) is vendor context, not Hami proof.
+- D93: official NDRRMA index rechecked 29 Nov; #03 /466–467 confirmed, #04 /468 remains latest Gorkha-specific item. #03 PDF was previously inspected 20 Oct; #02/#04 PDFs unread. No #05 surfaced (not proof of absence). Gorkha DAO's path-reopening notice predates the 11 Oct event; no event-specific post-flood road/power notice surfaced. Restoration remains UNKNOWN; NDRRMA is manual-only / NOT CLEARED.
+- Existing source-time seam remains incomplete; five registry entries are expired and NDRRMA is absent. No source write or clearance change. Dhangadhi waste flows, EV battery lifecycle, D95 and cash-access work remain independent portfolio tracks.
+- No code change, new D-number, UNKNOWN_MAP edit, source ingestion, contact, publication, spend, payment or production action. Verify Hami Runtime was not touched.
+
+## Next
+1. Inspect local LiveKit CLI/patch on authorized Mac without Docker.
+2. Obtain explicit Docker authorization before any local LiveKit room.
+3. Wire true capture-to-render callback.
+4. Resolve media canonical repo choice and FFmpeg/WHIP CI prerequisite.
+5. Continue D93 #02/#04 PDF and restoration evidence, then broader discovery.
+
 ## Current continuation — 2026-11-28 04:39 +0545 — Dhangadhi material-flow and Patela status update
 
 - Run-start main: 2f8289022a2fd1cab0e6ccb493449cb383554ace; main is the default branch. Four documentation-only commits after code-bearing 209b changed only HANDOFF, LOG, QUEUE, STATE, CAPABILITY_QUEUE and PUBLIC_SOURCES. Current code tree remains the 209b tree; no implementation changed.
