@@ -1,3 +1,15 @@
+## 2026-11-30 05:07 +0545 — energy trade / recovery follow-up
+
+Keep Hami-wide discovery, capability work and existing engineering priorities running in parallel. This D96 evidence increment is not a mission gate and does not create a new D-number.
+
+1. Obtain the original CEA permission letter and project list for the 594 MW IEX approval and separate 21.34 MW Seti Khola approval. Reconcile the earlier 609 MW, the rounded 594 MW core and 615.02 MW combined figure; explain the remaining 15 MW only from primary evidence.
+2. Verify actual IEX DAM/RTM dispatch and NEA settlement after 18 Nov from the November CEA report when published. The approval is not proof of delivery; the 29 Nov Rs20.4837bn figure ends mid-November.
+3. Reconcile the reported 1,004 MW winter import authorization against the separate 654 MW and 350 MW approvals, preserving each approval's time windows, routes and expiry. Do not describe it as firm continuous supply.
+4. Obtain dated official plant-level generation and evacuation status for Chilime, Trishuli, Devighat and affected Bhotekoshi–Trishuli lines. Keep NDRRMA household electrification, World Bank affected capacity and NEA dispatch as separate measures.
+5. Read the original NEA FY2025/26 Highlights and monthly Load Dispatch Centre energy-balance pages or audit to resolve 3,965 vs 3,938 GWh exports and 1,171 vs 1,155 GWh imports.
+6. Keep NEA, CEA, NDRRMA and this World Bank report manual-citation-only until each exact source's robots/terms/purpose/fields are reviewed and a valid clearance exists. No source registration, ingestion, body retention, provider transmission or external contact.
+7. No UNKNOWN_MAP/D-number change until the existing projection path is run and checked. Do not retry the blocked research-planner source edit through another tool.
+
 ## 2026-11-30 04:55 +0545 — regulatory and production-state follow-up
 
 Keep all existing engineering priorities and parallel Hami discovery tracks unchanged.

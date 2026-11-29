@@ -1,3 +1,18 @@
+## 2026-11-30 05:07 +0545 — evidence delta for existing D96 and source-time capability
+
+Run-start main SHA `f4824c51031ae2596bdb1f3140da04e0042f2c90`. This is an evidence-quality increment to existing D96 grid/connection work and the separate Bhotekoshi–Trishuli recovery track; it is not a new capability taxonomy, D-number or ledger.
+
+- CEA's official October 2026 Monthly Market Monitoring Report (signed 28 Nov 19:31; data 1–31 Oct) records Nepal IEX sales of 66.10 MU DAM + 176.41 MU RTM, less 3.89 MU RTM purchases = 238.62 MU net IEX sales. This is actual IEX flow only, not all exports or revenue. https://www.cea.nic.in/api/dashboardReports/view-pdf/en/703b9df7-5a98-47ee-aeb0-89d385780577
+- NEA-attributed reports say 594 MW was approved for IEX from 18 Nov 2026 to 14 Jun 2027, plus a separate 21.34 MW Seti Khola approval to 31 Aug 2027; total authorised exports to India reported at 1,198 MW. 594 vs 615.02 is an aggregation/rounding difference when Seti is included. The earlier 609 MW bilateral authorization expired 31 Oct; the 15 MW difference remains unexplained. Grant date is reported as 17 vs 18 Nov; effective start is reported as 18 Nov. Actual post-18-Nov dispatch and settlement remain UNKNOWN. The 40 MW Bangladesh window ended 15 Nov. https://english.ratopati.com/story/87299/permission-granted-for-export-of-a-total-of-1198-mw-of-electricity-from-nepal-to-india
+- NEA's 29 Nov preliminary figure of Rs20.4837bn / 2.3887bn units covers mid-Jul–mid-Nov only; it cannot validate sales after the 18 Nov approval. https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months
+- NDRRMA #08 (8 Sep 19:00) reports household electrification and search/clearance activity; World Bank Oct 2026 separates 281.1 MW direct operational hydro+solar physical damage, 149.6 MW transmission-related disruption and 395.02 MW under-construction capacity. The reported 430.7 MW is affected operational generation/transmission capacity, not lost energy or permanent outage. https://ndrrma.gov.np/mediafiles/publications/SitRep_ENG_08_08092026_compressed.pdf ; https://www.worldbank.org/en/country/nepal/publication/nepaldevelopmentupdate
+- NEA's FY2025/26 report extraction flags 3,965 vs 3,938 GWh export totals between Highlights and the monthly energy-balance table; latest-year figures are provisional pending audit. https://nepalpublicdata.com/figure-energy_month.html
+
+Reusable need: reconcile plant/operator, line/substation, approval and market route, contract window, dispatch, outage/repair, curtailment and settlement with separate publication time, retrieval time, source-effective cutoff and claim scope. Reuse existing ENTITY/RELATION/EVENT/EVIDENCE/CAPABILITY/ACTION primitives and the existing Signal/Evidence provenance seam. No new model/table/collector. Current source code still lacks a dedicated effective cutoff; metadata/provenance merge, duplicate refresh, freshness and citation gaps remain. Existing tests do not cover effective-cutoff round-trip or duplicate refresh.
+
+Authorization remains blocking for automated collection: five current clearances are expired; NEA, CEA and NDRRMA are not registered; the World Bank Indicators API clearance does not cover the report. Manual citation only. No source registration, ingestion, body retention, provider transmission or code edits. No owner action removed; OWNER_INTERVENTIONS_PER_REAL_TRANSACTION remains NOT MEASURABLE because no verified real transaction occurred.
+---
+
 ## 2026-11-30 04:55 +0545 — Digital Mobility Service Operation Standards 2082: draft status and ride-hailing data
 
 ### Source status and chronology

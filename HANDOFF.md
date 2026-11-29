@@ -1,3 +1,28 @@
+## 2026-11-30 05:07 +0545 — Nepal power trade and flood-recovery handoff
+
+Run-start main SHA: `f4824c51031ae2596bdb1f3140da04e0042f2c90`; only branch `main`. This is a parallel Hami discovery track, not a gate on the mission or other work.
+
+**What changed in the world evidence**
+- CEA's official October 2026 market report was signed 28 Nov 19:31 and covers 1–31 Oct. It records Nepal IEX sales of 66.10 MU DAM and 176.41 MU RTM, with 3.89 MU RTM purchases: 238.62 MU net IEX sales. This is IEX-only actual market flow, not all exports or revenue.
+- NEA-attributed reporting says the 609 MW bilateral window expired 31 Oct; 40 MW Bangladesh seasonal export ended 15 Nov; CEA then approved 594 MW of eligible projects for IEX from 18 Nov–14 Jun 2027, plus separate 21.34 MW Seti Khola approval to 31 Aug 2027. Total authorised exports to India are reported at 1,198 MW. The 594/615.02 headlines are reconcilable by rounding and inclusion of Seti; the 609-to-594 gap and 17/18 Nov grant-date discrepancy remain unresolved. The 16 Nov Rs135.82m/day figure was potential, not realized, and is stale for the 594 MW reauthorization; post-18-Nov dispatch/payment is UNKNOWN.
+- NEA's 29 Nov preliminary four-month figure (mid-Jul–mid-Nov) is Rs20.4837bn / 2.3887bn units. It does not validate post-18-Nov dispatch. Multiple outlets repeat the same NEA source family.
+- The NEA FY2025/26 report page is updated 29 Nov, but the report was published 18 Aug and covers FY2082/83. A third-party extraction flags 3,965 vs 3,938 GWh export totals in the Highlights vs monthly energy-balance table; latest-year figures are provisional pending audit.
+- NDRRMA #08 (8 Sep 19:00) reports search/clearance at named Bhotekoshi–Trishuli hydro sites and 99% Nuwakot household electrification; household service is not plant generation/evacuation status. The World Bank Oct 2026 assessment separates 281.1 MW direct operational hydro+solar physical damage, 149.6 MW transmission-related disruption and 395.02 MW under-construction capacity; 430.7 MW is affected operational generation/transmission capacity, not lost energy or permanent outage.
+- Keep this Aug 26 Rasuwa–Bhotekoshi event separate from Gorkha–Budhigandaki and the later Sintaphu GLOF.
+
+**Capability and source boundary**
+- Reuse existing D96 grid/connection work and the existing source-time/provenance capability. Existing Signal/Evidence fields and relations are sufficient; no new primitive, table, model, collector or ledger. Current seam lacks a dedicated effective cutoff and has metadata/provenance merge, duplicate-refresh, freshness and citation gaps; tests do not cover effective-cutoff round-trip or duplicate refresh.
+- All five runtime source clearances are expired. NEA, CEA and NDRRMA are not registered; the World Bank Indicators API clearance is not clearance for the World Bank report. Robots/terms for NEA/CEA were inaccessible. Manual factual citation only; no collection, source registration, body retention or provider transmission.
+- No code edit or source-write bypass. No new D-number or UNKNOWN_MAP change until the existing projection path can be regenerated and checked.
+
+**Resume next**
+1. Find the official CEA approval letter/project list; reconcile 609/594/615.02 MW and the 1,004 MW winter import approvals with their exact routes, hours and expiry.
+2. Verify actual post-18-Nov dispatch/settlement from the November CEA report when published; keep approvals separate from deliveries.
+3. Find dated NEA/MoEWRI/DAO evidence for Chilime, Trishuli, Devighat and affected evacuation-line restoration.
+4. Read the original NEA annual-report Highlights/monthly-balance pages or audit to resolve the 3,965/3,938 GWh difference.
+5. Keep all new sources manual-only until exact source rights and fields are reviewed. No contact or operational action.
+
+Exact-head verification at run start: CI 46322394675 11/11 passed; secret scan 46322394574 passed; independent deploy verification 46322394577 failed HTTP 402. Hami Vercel deployment READY, but DATABASE_URL was unset and durable shared persistence remains UNKNOWN. No post-commit verification is implied by this handoff.
 ## 2026-11-30 04:55 +0545 — post-commit verification and ride-hailing regulation
 
 Current main after the first documentation increment: 86b7c88c3e1fb69da2afd0fc38bb2395382516be; only branch main.
