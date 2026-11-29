@@ -1,5 +1,18 @@
 ## Current queue — 2026-11-29 04:50 +0545 — preserve LiveKit priority and resolve exact blockers
 
+## 2026-11-30 04:40 +0545 — parallel discovery queue addition
+
+Keep the existing M0–M9/Hami-media engineering priorities and their verification gates unchanged. Hami-wide discovery continues in parallel; this transport finding is not a gate for other domains.
+
+1. Resolve the public evidence identity question: is Sajha's 17 September NCHL/NIMB/Slash Plus deployment the same deployment covered by SET4NPL's Sajha MoU, or a separate operator system? Require an explicit public contract, partner statement or deployment record; do not infer from matching payment brands.
+2. Find dated Q4 2026 SET4NPL pilot evidence: operators, routes, vehicle/device counts, actual use, transaction/settlement totals, offline behaviour, smartcard availability and passenger/crew inclusion. No search result is not proof that no pilot exists.
+3. Trace ownership and data governance: who controls vehicle/route/GPS/fare data, who operates the system after project funding, service levels, vendor support, privacy, refunds/disputes and digital-asset exit.
+4. Retrieve the official NRB LTV circular and National Transport Policy 2083 text; preserve the distinction between large public EVs and EMB micro/minibuses.
+5. After 30 November, verify whether GGGI's remaining activities were completed and GIZ's direct technical-cooperation transition actually occurred.
+6. Continue other Hami discovery tracks (Dhangadhi waste, EV battery lifecycle, cold-chain/asset utilisation, cash access and other geographies) independently. Do not invent a new project or contact actors.
+7. No new D-number or UNKNOWN_MAP edit until the existing projection/synchronisation path is available and passes. No source registration or automated collection until exact source robots/terms/purpose/fields are reviewed.
+
+
 1. **P0 — Inspect the actual LiveKit CLI patch on the authorized Mac, without Docker.** Re-read `/Users/nirojpaudyal/Downloads/livekit-cli`: exact HEAD, dirty tree, patch/build evidence, `receiverStatsRecorder` registration, `Get(ssrc)` lifetime, real subscriber PeerConnection/SSRC mapping, cleanup, flags and instrumentation. Upstream refs are now verified: CLI v2.19.4 = `297b4ccad2b1e22ba87f33215decba06e266c3c0`, server v1.13.11 = `385aa40f9292fe1db8caad87301e4b285b7c198a`, Go SDK v2.19.0 = `62700ab84291b63c2170e244e1815431880dffa9`. Local checkout remains inaccessible. Inspection does not authorize Docker.
 2. **P0 — True capture-to-render.** Add/use an actual decoder/presentation callback (or browser `requestVideoFrameCallback`), capture after source-frame production and before encoding, match the same frame ID at presentation, and use one monotonic clock. Require >=300 rendered frames per subscriber over >=60s; report p50/p95/p99/max. Receive/assembly timestamps remain diagnostic only.
 3. **P0 — Reconcile the two media copies before any sync.** Public `kn33r0s3/hami-media` main `529fe281` and `ForgeOS/services/hami-media` code-bearing `209b7add` differ in `main.go`, module path and Go version. `docs/canonical-repo.md` recommends standalone but records no owner decision. Do not sync or delete either copy until canonical ownership is explicitly settled.

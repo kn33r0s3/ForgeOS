@@ -1,5 +1,20 @@
 ## Current continuation — 2026-11-29 04:50 +0545 — LiveKit M0 preflight and Hami-wide evidence recheck
 
+## 2026-11-30 04:40 +0545 — current state
+
+Hami's mission and breadth remain settled. This run advances one evidence-backed cross-domain finding without making Hami-wide progress conditional on it.
+
+Run-start main: 02f7ac26a467732583ac60b2e099c3da7886d08c; only branch main. Exact-head CI passed 11/11, secret scan passed, and the Hami production deployment was READY for this SHA. The bounded runtime check found no errors in 24h and 15 info events in 50m; this is not a complete functional test. ForgeOS deployment verification remains blocked by Vercel account status/HTTP 402.
+
+Discovery: SET4NPL's independent evaluator documented a technically demonstrated but not yet sustained-at-scale e-ticketing solution, fragmented route/registration/fitness/emissions responsibilities, and a Sajha Yatayat MoU with an Aug–Sep 2026 rollout target. NCHL independently confirms an Oct 1 agreement with GIZ/SET4NPL and, in a separate public update, a live NCHL–Sajha digital ticketing deployment with NIMB and Slash Plus. Media report Sajha's launch on Sep 17. The public evidence does not establish whether the Sajha deployment is the SET4NPL platform or a parallel integration. SET4NPL's public page still says “Coming Soon”; that undated page is not proof that no pilot exists.
+
+The reusable capability candidate is an evidence-backed crosswalk joining operator/vehicle/route, registration/permit/fitness, GPS/trip, fare/payment/settlement, charging, finance, workforce and transport-MRV events. Use aggregate/privacy-minimised data and existing ENTITY/RELATION/EVENT/EVIDENCE/CAPABILITY/ACTION primitives. No operational coordination failure beyond the evaluator's documented project-context fragmentation is asserted.
+
+Current code seam remains the existing Signal/Evidence provenance path: published_at, retrieved_at and provenance exist, but no dedicated effective-data-cutoff field or tested end-to-end preservation of a source-declared cutoff. The five existing source clearances are expired; no NCHL/MAF/SET4NPL/Sajha/Slash Plus source is cleared. All new source work was manual only.
+
+No source code, tests, schema, source registry, generated projection or deployment config changed. No new D-number; UNKNOWN_MAP unchanged. No contact, spending, publishing, collection, provider transmission or other external action.
+
+
 - ForgeOS main: `f5d80bedf549ce88578e1334630cba0f43768f5b`; code-bearing media SHA: `209b7addd319bbd1061f46f6e34cb3ad82109458`. Exact-head ForgeOS CI 46080226155 passed 11/11 jobs; Go tests/vet/build and Darwin/arm64 + Windows/amd64 cross-builds passed on Go 1.24.0 linux/amd64. Secret scan 46080226209 passed. Independent deploy verifier 46080226191 failed at production content fetch with HTTP 402; production health UNKNOWN.
 - Standalone public hami-media main: `529fe2818dd29db4cc1e5382e6409d4ec56a9844`. It diverges from the ForgeOS embedded copy; Go module paths/versions and main.go blobs differ. The standalone repo recommends itself as canonical but leaves the owner decision open. Do not sync/delete either copy yet.
 - Public hami-media CI 46189649421 fails both test jobs because `TestClusterDWHIPFFmpegEncoderAttempt` cannot find `ffmpeg`; no WHIP offer was created. Prior guidebook evidence says generic Debian FFmpeg may lack the WHIP muxer. Pin a verified WHIP-capable build or record unsupported environment explicitly; do not silently skip.
