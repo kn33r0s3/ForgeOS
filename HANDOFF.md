@@ -1,3 +1,68 @@
+## 2026-11-30 05:25 +0545 — LiveKit M0 instrument inspection, exact-head checks and D96 approval-total reconciliation
+
+Run-start main SHA: `bcfd5c5ed7d8e382862b0c018e0b6e497d3337e0`; only branch `main`. The parent `f4824c51031ae2596bdb1f3140da04e0042f2c90` changed only the existing continuity documents (HANDOFF, LOG, QUEUE, STATE and CAPABILITY_QUEUE); current ForgeOS media code is still the code-bearing `209b7addd319bbd1061f46f6e34cb3ad82109458`. Re-read AGENTS.md, HANDOFF.md, STATE.md, QUEUE.md, docs/BRAIN.md, docs/UNKNOWN_MAP.md, docs/CAPABILITY_QUEUE.md, LOG.md, docs/ops/discovery-loop.md and docs/PUBLIC_SOURCES.md. Inspected current Compose, Pion media source/tests, duplicate SFU route, standalone hami-media CI and LiveKit CLI upstream source.
+
+### Exact-head verification
+
+- ForgeOS CI [46324544733](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544733) completed **11/11 jobs passed** on exact SHA `bcfd5c5ed7d8e382862b0c018e0b6e497d3337e0`. The `hami-media-go` job passed native Pion tests, vet, build and Darwin/arm64 + Windows cross-builds; this is not LiveKit verification.
+- Secret scan [46324544754](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544754) passed on the same exact SHA.
+- Independent deployment verifier [46324544738](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544738) failed at **Fetch production content**: curl returned HTTP 402 and the response was empty. Production-content checks, protected owner-cycle probe and final evaluation were skipped. Production health remains UNKNOWN.
+- This tracker did not query Vercel runtime telemetry; the separate Verify Hami Runtime automation was not inspected, edited, paused, duplicated or invoked.
+
+### M0–M9: upstream instrument boundary, no milestone change
+
+The upstream LiveKit CLI v2.19.4 commit is `297b4ccad2b1e22ba87f33215decba06e266c3c0`. Direct source inspection:
+
+- [`pkg/loadtester/loadtester.go`](https://github.com/livekit/livekit-cli/blob/297b4ccad2b1e22ba87f33215decba06e266c3c0/pkg/loadtester/loadtester.go), blob `7c48317aa2fb2eeff43cae9547bfafe5aa00b50d`, subscribes through `onTrackSubscribed`, keys its counters by `track.ID()`, and consumes `TrackRemote.ReadRTP()` through SampleBuilder.
+- [`pkg/loadtester/stats.go`](https://github.com/livekit/livekit-cli/blob/297b4ccad2b1e22ba87f33215decba06e266c3c0/pkg/loadtester/stats.go), blob `4e4a435b92bd78999ad49e19f35dbfea15bda0f9`, stores track ID, kind, start time, packet/byte counters and dropped count. The SampleBuilder's `PopPackets` returns RTP packets belonging to a completed frame; these counters are not the required per-SSRC RTCStats interval recorder.
+- The stock upstream tag has no `receiverStatsRecorder`, no `Get(ssrc)` recorder retention, no interval `PacketsLost/Jitter/LastPacketReceivedTimestamp` deltas, and no decoder/presentation callback. It therefore cannot establish the requested per-real-subscriber SSRC proof or capture-to-render latency. This does **not** prove what the historical local patch contains; that patch must be inspected separately.
+- The historical local checkout `/Users/nirojpaudyal/Downloads/livekit-cli` is absent from this automation runner. The container has no `/workspaces` checkout, no user Mac filesystem, no Docker CLI, and Go 1.23.2 linux/amd64 (not the reported Go 1.27.4 darwin/arm64 host). The current user Mac's checkout, dirty tree, local patch, build, recorder registration, getter lifetime, PeerConnection/SSRC association and cleanup remain UNKNOWN.
+- Current root `docker-compose.yml` contains no LiveKit service/profile. `services/hami-media/go.mod` is Pion WebRTC v4.2.26, not the LiveKit SDK. `services/hami-media/main.go` explicitly defines the 9,000-publisher / 10,000-viewer M9-H selective-subscription topology contract; its own comment says configuration is not a capacity measurement.
+- Task 019's NO-DOCKER stop order remains binding. No Docker command, LiveKit room, Cloud/premium use or paid infrastructure occurred.
+
+**All M0–M9 remain NOT MEASURABLE.** M0 has no current LiveKit room, no real subscriber SSRC getter proof, no five consecutive 1-second interval deltas, no 60-second / 300-rendered-frame run, no actual presentation callback or matched frame IDs, and no p50/p95/p99/max capture-to-render distribution. M1–M9 have no qualifying current LiveKit results. No milestone state changed.
+
+### Independent engineering dimensions
+
+| Dimension | Current evidence and boundary |
+|---|---|
+| Build | ForgeOS Pion media build/cross-build passed in CI; local patched LiveKit CLI build UNKNOWN. |
+| Unit/integration | ForgeOS exact-head CI passed; standalone public hami-media CI separately fails its FFmpeg-dependent test. No LiveKit integration run. |
+| Real RTP | Pion loopback tests only; no current LiveKit-room RTP proof. |
+| Capture-to-render | NOT VERIFIED; stock CLI has no presentation callback. |
+| Fanout | Existing Pion 1P/2V same-track TEST is not a LiveKit fanout result. |
+| Room capacity | No LiveKit capacity measurement. |
+| Multi-room distribution | Target architecture only; no qualifying multi-room LiveKit result. |
+| Reliability/failover | No qualifying LiveKit failover result. |
+| Security | The separate `services/hami-sfu` remains unreferenced by root Compose and not established as deployed; static review confirms `GET /api/rooms` accepts any valid token and lists all room names and participant identities. Do not run/deploy it. |
+| Full target | 9,000 publishers + 10,000 viewers remains a selective-subscription design target, not a measured result. |
+
+### Separate Pion hami-media track — do not conflate with LiveKit
+
+- Standalone public `kn33r0s3/hami-media` main is `529fe2818dd29db4cc1e5382e6409d4ec56a9844`. Its [CI run 46189649421](https://github.com/kn33r0s3/hami-media/actions/runs/46189649421) failed in both `check` and `loopback-integration` at `TestClusterDWHIPFFmpegEncoderAttempt`: `exec: "ffmpeg": executable file not found in $PATH`; no WHIP offer was created (`offers=0`). The current workflow has no FFmpeg setup step. The test invokes `-c:v libx264 -f whip`; the existing guidebook also records a Debian FFmpeg build with no WHIP muxer.
+- FFmpeg's official release history says the WHIP muxer was introduced in 8.0. A compatible CI binary must actually expose both the `whip` muxer and `libx264` encoder; pin and assert those capabilities rather than assuming a generic distro package is sufficient. This is a test-environment prerequisite, not a capacity failure.
+- Standalone `docs/capacity.md` reports six strict 20-publisher × 8,000-viewer runs, a 20 × 10,000 loopback-limit failure and a pending 10 × 6,000 rung. Its code-derived cap remains 20 / 7,500 pending re-derivation. `docs/livekit-comparison-oss.md` still has the comparable Linux hardware anchor TBD and G2 (remote viewer media receipt + TURN relay) open. These are separate Pion project claims, not LiveKit M0–M9 evidence or a fair head-to-head benchmark.
+
+### D96 — new approval-total reconciliation lead
+
+- Ratopati's 3 Nov report, attributing figures to the Ministry of Energy progress report, says India's approved export capacity had reached about 1,179 MW after an additional 31 MW: https://english.ratopati.com/story/85525/electricity-exports-worth-rs-16-billion-in-the-first-quarter-capacity-increased-towards-india-40-mw-resumed-towards-bangladesh
+- Ratopati's 19 Nov report says the 594 MW IEX approval comprised a rounded 205 MW PTC allocation and 389 MW NVVN allocation, plus a separate 21.34 MW Seti Khola permission; it reports a total of 1,198 MW authorised to India: https://english.ratopati.com/story/87299/permission-granted-for-export-of-a-total-of-1198-mw-of-electricity-from-nepal-to-india
+- Asia Daily's 19 Nov account gives the underlying components as 204.58 + 389.10 = 593.68 MW (rounded to 594), plus 21.34 MW Seti = 615.02 MW. It also quotes prior aggregate capacity as 652 or 654 MW, yielding 1,267.02 or 1,269.02 MW, and mentions a further 300 MW in a broader tally of about 1,569 MW: https://asiadaily.org/news/19193/
+- The component arithmetic reconciles the 594 / 615.02 headlines: 593.68 MW core rounds to 594; adding Seti gives 615.02. The exact core is 15.32 MW below the expired 609 MW bilateral allocation. The aggregate totals (1,179 / 1,198 / 1,267.02 / 1,269.02 / ~1,569) are not reconciled; these accounts may use different active/expired approvals, routes, counterparties or India-only versus wider scopes. They cite Ministry/NEA sources and are not independent primary approval records. The original CEA letters and eligible-project list were not retrieved.
+- Actual post-18-Nov dispatch, scheduled MWh, market prices and NEA settlement remain UNKNOWN. Approval MW is not delivered energy or revenue. Keep this within existing D96 and the current Signal/Evidence source-time seam; no new model, table, collector or D-number.
+
+No code, test, schema, source-registry, generated projection or deployment configuration changed. No source registration, ingestion, body retention, provider transmission, contact, publishing, spending, payment, production action or Docker execution occurred. No UNKNOWN_MAP change; no new D-number. Verify Hami Runtime remains untouched.
+
+### Next resumable work
+
+1. On the authorized Mac, inspect the exact local LiveKit CLI checkout without Docker: HEAD, dirty tree, local patch/build, `receiverStatsRecorder` registration, `Get(ssrc)` lifetime, real subscriber PeerConnection/SSRC association, cleanup and flags.
+2. Do not run the LiveKit local-room stage until the owner explicitly authorizes Docker. Then prove per-subscriber RTP reception separately from render latency.
+3. Add an actual decoder/presentation callback (or browser `requestVideoFrameCallback`), same-frame identity and one monotonic clock before any 100 ms capture-to-render claim.
+4. Pin a known FFmpeg build with both WHIP and libx264 for standalone hami-media CI; verify muxer/encoder capabilities, then rerun both jobs.
+5. Keep the duplicate `services/hami-sfu` contained and resolve the canonical standalone-vs-ForgeOS media decision through the authorized path.
+6. Obtain the original CEA approval letters/project list and reconcile active approvals and expiry windows; then verify November dispatch/settlement and dated plant/evacuation restoration.
+7. Continue D93, D95, Dhangadhi, EV lifecycle and other Hami-wide discovery independently; no media experiment gates the settled mission.
+
 ## 2026-11-30 05:07 +0545 — Nepal power trade and flood-recovery handoff
 
 Run-start main SHA: `f4824c51031ae2596bdb1f3140da04e0042f2c90`; only branch `main`. This is a parallel Hami discovery track, not a gate on the mission or other work.

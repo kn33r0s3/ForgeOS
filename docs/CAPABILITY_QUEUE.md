@@ -1,3 +1,41 @@
+## 2026-11-30 05:25 +0545 — M0 upstream instrumentation boundary and D96 approval-total reconciliation
+
+### LiveKit source inspection — not a runtime result
+
+- Upstream LiveKit CLI v2.19.4 is commit `297b4ccad2b1e22ba87f33215decba06e266c3c0`. Its loadtester source reads RTP and assembles complete frames, then stores counters by TrackID; its stock stats are not the requested receiverStatsRecorder keyed by real SSRC. No stock `Get(ssrc)` retention, RTCStats interval loss/jitter/last-packet metrics or decoder/presentation callback was found.
+- The local patched checkout and current user Mac are inaccessible to this run. The runner has no `/Users` or `/workspaces` checkout, no Docker CLI and Go 1.23.2 linux/amd64. The local patch/build and current Mac preflight remain UNKNOWN.
+- ForgeOS root Compose has no LiveKit service/profile; `services/hami-media` is Pion. Its M9-H 9,000/10,000 constants explicitly define a selective-subscription target contract, not a capacity result. The 19,000 total participants are not 90 million simultaneous deliveries.
+- **M0–M9 remain NOT MEASURABLE.** No LiveKit room, per-subscriber SSRC interval proof, five consecutive 1-second deltas, 60-second / 300-rendered-frame run, same-frame capture/render timestamps, latency distribution, capacity, multi-room, failover or full-target result was produced.
+
+### Independent engineering dimensions
+
+| Dimension | Current result |
+|---|---|
+| Build | ForgeOS Pion media CI passed; local patched LiveKit CLI build UNKNOWN. |
+| Unit/integration | ForgeOS exact-head CI passed; standalone public hami-media CI fails because FFmpeg is missing; no LiveKit integration run. |
+| Real RTP | Pion loopback only; LiveKit RTP NOT MEASURABLE. |
+| Capture-to-render | NOT VERIFIED; no actual presentation callback. |
+| Fanout | Pion 1P/2V TEST only; no LiveKit fanout result. |
+| Room capacity | LiveKit NOT MEASURABLE. |
+| Multi-room distribution | Design target only; NOT MEASURABLE. |
+| Reliability/failover | No qualifying LiveKit result. |
+| Security | Duplicate `services/hami-sfu` is not in Compose or known deployed; its room-list route accepts any valid token and exposes all room/participant identities. Do not run/deploy. |
+| Full target | 9,000 publishers + 10,000 viewers remains a selective-subscription design target only. |
+
+### Separate Pion hami-media prerequisite
+
+Standalone `kn33r0s3/hami-media` main `529fe2818dd29db4cc1e5382e6409d4ec56a9844` CI [46189649421](https://github.com/kn33r0s3/hami-media/actions/runs/46189649421) fails both jobs at `TestClusterDWHIPFFmpegEncoderAttempt` because `ffmpeg` is absent; the test requires `-c:v libx264 -f whip`. The current workflow has no FFmpeg installation. Existing guidebook records a Debian build without WHIP. FFmpeg 8.0 introduced the WHIP muxer; pin a build that actually exposes both `whip` and `libx264`, assert those capabilities, then rerun. This is not a capacity result.
+
+The standalone Pion capacity document reports six strict 20 × 8,000 runs and a 20 × 10,000 local loopback-limit failure; the code-derived cap remains 20 / 7,500 pending re-derivation. The comparison preregistration still has a Linux hardware anchor TBD and G2 remote media/TURN receipt open. These claims do not qualify as LiveKit M0–M9 evidence.
+
+### D96 — existing grid/connection question
+
+- 3 Nov Ratopati (Ministry-attributed) reports about 1,179 MW approved to India after +31 MW. 19 Nov Ratopati reports 1,198 MW total after a 594 MW IEX core and separate 21.34 MW Seti approval. 19 Nov Asia Daily gives exact components 204.58 + 389.10 = 593.68 MW (rounded to 594), plus 21.34 = 615.02 MW, but quotes previous aggregate totals of 652 or 654 MW and wider totals of 1,267.02 / 1,269.02 / about 1,569 MW.
+- The new component arithmetic is consistent; published aggregate totals and scope are not reconciled. The 593.68 MW core is 15.32 MW below the expired 609 MW allocation. The original CEA letters/project list and actual post-18-Nov dispatch/settlement remain UNKNOWN.
+- Reuse existing D96 and Signal/Evidence provenance. Reconcile project, trader, route, approval version, effective window, expiry, dispatch MWh, price and settlement; no new model/table/collector. Manual citations only; no source ingestion or provider transmission.
+
+---
+
 ## 2026-11-30 05:07 +0545 — evidence delta for existing D96 and source-time capability
 
 Run-start main SHA `f4824c51031ae2596bdb1f3140da04e0042f2c90`. This is an evidence-quality increment to existing D96 grid/connection work and the separate Bhotekoshi–Trishuli recovery track; it is not a new capability taxonomy, D-number or ledger.
@@ -123,7 +161,7 @@ No code/test/schema/registry change, Docker command, LiveKit Cloud use, spend, s
 ### Current M0–M9 state
 | Milestone | Target | Status | Last evidence / exact environment | Independent verifier | Next action / blocker |
 |---|---:|---|---|---|---|
-| M0 | 1 publisher / 2 viewers | **NOT MEASURABLE** | 2026-11-26; code SHA `209b7add`; `ubuntu-latest`, Go 1.24.0, Pion v4.2.26; 1P/2V same-track Pion loopback TEST, 1.5s. Not LiveKit server. | GitHub Actions 45722771089, job 139584928091; validates test suite only. | Inspect historical LiveKit CLI checkout and recorder/SSRC path on authorized Mac; actual LiveKit room requires new Docker authorization; wire render callback. |
+| M0 | 1 publisher / 2 viewers | **NOT MEASURABLE** | 2026-11-30; ForgeOS code SHA `209b7add` (Pion, not LiveKit); upstream CLI v2.19.4 commit `297b4cc` inspected; [loadtester.go](https://github.com/livekit/livekit-cli/blob/297b4ccad2b1e22ba87f33215decba06e266c3c0/pkg/loadtester/loadtester.go) / [stats.go](https://github.com/livekit/livekit-cli/blob/297b4ccad2b1e22ba87f33215decba06e266c3c0/pkg/loadtester/stats.go). Stock stats are TrackID counters, not SSRC RTCStats or presentation timestamps; local patched checkout remains inaccessible. No LiveKit room run. | GitHub source inspection only; no independent runtime verifier. ForgeOS CI 46324544733 verifies Pion tests/build only. | Inspect exact local CLI HEAD/dirty tree/patch/build, recorder registration, `Get(ssrc)` retention, PeerConnection/SSRC mapping and cleanup on authorized Mac. No Docker until explicit owner authorization; add actual render callback and same-frame IDs before capture-to-render. |
 | M1 | 1 / 10 | **NOT MEASURABLE** | Historical local TEST note only; no current exact-head 1P/10 LiveKit run or raw per-viewer evidence. | None for current target. | Only after M0, run same LiveKit topology with 10 independent subscribers and selective subscription. |
 | M2 | 10 / 50 | **NOT MEASURABLE** | Historical local TEST note only; no current exact-head multi-publisher/subscriber evidence. | None for current target. | After M1, verify 10 publishers, 50 viewers, track/SSRC mapping and simultaneous selected subscriptions. |
 | M3 | 50 / 100 | **NOT MEASURABLE** | Historical local TEST note only; no current exact-head multi-track room result. | None for current target. | After M2, test multi-track room behavior and per-subscriber selective delivery. |

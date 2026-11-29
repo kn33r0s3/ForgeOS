@@ -1,3 +1,16 @@
+## 2026-11-30 05:25 +0545 — LiveKit M0 and D96 follow-up
+
+Keep LiveKit capacity as the active engineering priority, while Hami-wide discovery continues independently.
+
+1. **P0 — Local LiveKit CLI preflight, no Docker.** On the authorized Mac inspect `/Users/nirojpaudyal/Downloads/livekit-cli`: exact HEAD, dirty tree, local patch/build, `receiverStatsRecorder` registration, `Get(ssrc)` retention, real subscriber PeerConnection/SSRC association, cleanup and flags. The upstream v2.19.4 tag lacks that local recorder.
+2. **P0 — Owner authorization gate.** Do not run Docker or direct anyone to run it. A LiveKit local room requires new explicit owner authorization; inspection alone is not authorization.
+3. **P0 — M0 latency contract.** Add/use a real decoder/presentation callback or browser `requestVideoFrameCallback`, capture before encoding, match the same frame ID at render, use one monotonic clock, and require >=300 rendered frames/subscriber over >=60s. Keep receive/assembly timing separate.
+4. **P0 — Standalone hami-media CI.** Pin a WHIP-capable FFmpeg build with `libx264`; assert `ffmpeg -muxers` contains `whip` and `ffmpeg -encoders` contains `libx264`; rerun both CI jobs. Do not assume generic Debian/Ubuntu FFmpeg is sufficient.
+5. **P0 — Media repository/security boundary.** Keep standalone and ForgeOS media copies unsynchronized until the owner settles canonical ownership. Do not run/deploy the duplicate `services/hami-sfu`; its global room-list endpoint accepts any valid token and exposes room/participant identities.
+6. **P1 — D96 primary approvals.** Retrieve the original CEA letters and project list; reconcile the 1,179 / 1,198 / 1,267.02 / 1,269.02 / ~1,569 aggregate tallies with exact active/expired windows, India-only versus wider scope, trader and route. The 593.68 MW core rounds to 594; adding Seti 21.34 gives 615.02. Do not infer delivery.
+7. **P1 — D96 actual flows/restoration.** Verify post-18-Nov IEX DAM/RTM MWh, prices and NEA settlement from the November CEA report when published; obtain dated plant and evacuation-line status. Keep approval, dispatch, settlement and household electrification separate.
+8. **Parallel Hami-wide work.** Continue D93 #04 PDF/restoration, D95 cold-chain, Dhangadhi waste-to-value, EV battery lifecycle, transport and other value domains. No media experiment gates the mission. No source ingestion or contact without exact rights/authorization review.
+
 ## 2026-11-30 05:07 +0545 — energy trade / recovery follow-up
 
 Keep Hami-wide discovery, capability work and existing engineering priorities running in parallel. This D96 evidence increment is not a mission gate and does not create a new D-number.

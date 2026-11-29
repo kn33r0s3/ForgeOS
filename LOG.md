@@ -1,3 +1,31 @@
+## 2026-11-30 05:25 +0545 — LiveKit M0 source inspection and D96 approval-total reconciliation
+
+Run-start main `bcfd5c5ed7d8e382862b0c018e0b6e497d3337e0`, only branch `main`; current ForgeOS code-bearing media SHA remains `209b7addd319bbd1061f46f6e34cb3ad82109458`. Re-read all canonical continuity files and inspected current Compose, Pion code/tests, standalone hami-media workflow, LiveKit upstream source and exact-head workflows.
+
+### LiveKit M0 measurement boundary
+
+Upstream CLI v2.19.4 commit `297b4ccad2b1e22ba87f33215decba06e266c3c0` was inspected directly. `pkg/loadtester/loadtester.go` blob `7c48317aa2fb2eeff43cae9547bfafe5aa00b50d` subscribes by track and reads RTP through `TrackRemote.ReadRTP()`; it uses SampleBuilder and counts RTP packets from completed frames by TrackID. `pkg/loadtester/stats.go` blob `4e4a435b92bd78999ad49e19f35dbfea15bda0f9` only stores trackID, kind, startedAt, packet/byte counters and dropped count. This is not the required per-SSRC RTCStats recorder; the upstream source has no `receiverStatsRecorder`, `Get(ssrc)` retention, interval loss/jitter/last-packet metrics or actual presentation callback. The local patch remains UNKNOWN because `/Users/nirojpaudyal/Downloads/livekit-cli` is not mounted here.
+
+Container check: `/Users/nirojpaudyal/Downloads/livekit-cli`, `/workspaces/hami-media` and `/workspaces` are absent; Go is 1.23.2 linux/amd64; no Docker CLI is available. This is not the user's Mac. Root Compose has no LiveKit profile. No Docker command was run; Task 019's stop order remains binding.
+
+M0–M9 remain NOT MEASURABLE. No LiveKit room, real subscriber SSRC interval proof, 60-second / 300-rendered-frame sample, same-frame presentation timestamp, latency percentile or capacity run exists for this head. The ForgeOS Pion 1P/2V TEST is not LiveKit. The M9-H constants 9,000/10,000 in `services/hami-media/main.go` are an explicit selective-subscription topology contract only.
+
+### Separate Pion media CI
+
+Standalone `kn33r0s3/hami-media` main `529fe2818dd29db4cc1e5382e6409d4ec56a9844` CI [46189649421](https://github.com/kn33r0s3/hami-media/actions/runs/46189649421) fails in both jobs because `TestClusterDWHIPFFmpegEncoderAttempt` cannot find `ffmpeg`; no WHIP offer is created. Its test command requires `-c:v libx264 -f whip`, and the current workflow installs no FFmpeg. Existing guidebook records a Debian FFmpeg build with no WHIP muxer. FFmpeg's official 8.0 release added the WHIP muxer; a pinned CI build must verify both the `whip` muxer and `libx264` encoder before running the test. This is an environment prerequisite, not a capacity result.
+
+The standalone Pion docs report six strict 20 × 8,000 runs, a 20 × 10,000 loopback-limit failure and a pending 10 × 6,000 rung; the code-derived maximum remains 20 / 7,500 pending re-derivation. Its LiveKit comparison still has the comparable Linux hardware anchor TBD and G2 remote media/TURN receipt open. Do not conflate these claims with LiveKit milestones.
+
+### D96 evidence increment
+
+Ratopati on 3 Nov (attributing to the Ministry's progress report) says approved India export capacity reached about 1,179 MW after an additional 31 MW. Ratopati on 19 Nov reports a 594 MW IEX core and a separate 21.34 MW Seti Khola approval, with 1,198 MW total authorised to India. Asia Daily on 19 Nov gives 204.58 MW PTC + 389.10 MW NVVN = 593.68 MW (rounded to 594), plus 21.34 MW Seti = 615.02 MW; it also cites prior aggregate totals of 652 or 654 MW and a wider tally including a further 300 MW, giving 1,267.02 / 1,269.02 / about 1,569 MW. The components reconcile, but aggregate totals and scope do not. The exact 593.68 MW core is 15.32 MW below the expired 609 MW allocation. These are secondary reports citing Ministry/NEA sources; no primary CEA approval letter/project list was retrieved. Actual post-18-Nov dispatch, MWh, prices and settlement remain UNKNOWN. Sources: https://english.ratopati.com/story/85525/electricity-exports-worth-rs-16-billion-in-the-first-quarter-capacity-increased-towards-india-40-mw-resumed-towards-bangladesh ; https://english.ratopati.com/story/87299/permission-granted-for-export-of-a-total-of-1198-mw-of-electricity-from-nepal-to-india ; https://asiadaily.org/news/19193/
+
+### Exact-head checks and safety
+
+ForgeOS CI [46324544733](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544733) passed 11/11 on `bcfd5c5ed7d8e382862b0c018e0b6e497d3337e0`; secret scan [46324544754](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544754) passed. The independent verifier [46324544738](https://github.com/kn33r0s3/ForgeOS/actions/runs/46324544738) failed at production-content fetch with HTTP 402; production health UNKNOWN. The duplicate `services/hami-sfu` remains unreferenced by Compose and not established as deployed; its global room list is accessible to any valid token and exposes room/participant identities. Do not run/deploy it.
+
+No code, tests, schema, source registry, generated projection, deployment config, Docker, source ingestion, provider transmission, external contact, publishing, spend or production action occurred. No new D-number or UNKNOWN_MAP edit. Verify Hami Runtime was not touched.
+
 ## 2026-11-30 05:07 +0545 — Nepal electricity trade, flood recovery and source-time evidence
 
 Run-start main: `f4824c51031ae2596bdb1f3140da04e0042f2c90`; only branch `main`. This is one parallel discovery track; it does not gate Hami-wide work or alter the settled mission.
