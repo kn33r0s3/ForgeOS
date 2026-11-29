@@ -1,3 +1,27 @@
+## 2026-11-30 04:55 +0545 — Digital Mobility Service Operation Standards 2082: draft status and ride-hailing data
+
+### Source status and chronology
+- The 27-page government-hosted PDF is titled “Digital Mobility Service Operation Standards 2082”; its filename includes “मस्यौदा” (draft) and no publication or approval date is visible. The PDF preamble contains wording that the standard has been approved and brought into force, but it gives no approval date.
+- The current Ministry of Infrastructure Development page, redirected from the former MoPIT domain, lists “Digital Mobility Service Operation Standards 2082 (draft)” and a notice seeking opinions, suggestions and feedback. The direct notice page timed out in this review; the Ministry page itself was readable.
+- Kathmandu Post, 31 July 2026, reports the draft had remained under Ministry review for more than three months because of disagreements over fare caps, commissions and private-vehicle use. Ratopati, 8 August 2026, reports the DoTM information officer said existing ride-sharing companies were not formally registered because there was no clear legal basis. This is a reported official statement, not an independently queried registry.
+- No final Gazette or ministerial approval record surfaced in this bounded search. That does not prove none exists. Until an official approval and effective date are found, treat the document as a draft. The PDF's boilerplate approval clause is not sufficient evidence of enactment.
+
+### Scope and consequence
+- The draft defines digital mobility as app/web-based transport connecting passengers and providers, and explicitly includes ride-sharing and ride-hailing. It is not the conventional public-bus ticketing system discussed in the SET4NPL/Sajha research.
+- Proposed clauses include DoTM permission and a central system/API; provider, vehicle and driver records; vehicle QR identification; six-monthly reporting of transactions, drivers, vehicles, accidents and compensation; Social Security Fund participation; and an accident fund receiving 1% of each trip fare plus 0.5% of provider daily gross revenue.
+- The draft also proposes annual battery-health and high-voltage isolation testing, through the authorised vehicle dealer, for EVs used in ride-hailing. This is a possible future EV-lifecycle evidence source, but it is not a current legal requirement and must not be generalised to all EVs or public buses.
+- If enacted and implemented, the central system and periodic reporting could connect provider, driver, vehicle, permit, trip, fare, payment, insurance, social-security and EV inspection events. Potential public value includes clearer operator accountability, passenger/driver protection, formal income and payment records, and better EV safety evidence. These are potential outcomes, not measured results.
+- The DoTM registration gap is reported by Ratopati through an official's statement; no registry extract or direct government confirmation was retrieved. The draft's proposed rules do not prove current compliance or non-compliance.
+
+### Reusable capability and existing seam
+- This is a directly documented source-version/effective-time issue: the PDF preamble says approved/effective, while the filename and current official Ministry notice say draft. A reusable capability is to reconcile document publication, version, draft/final status, approval authority/date, Gazette publication, effective date and amendments through existing EVIDENCE provenance.
+- Reuse the six existing primitives only. No second legal registry, new taxonomy, or separate data architecture. Keep ride-hailing scope distinct from bus ticketing and transport MRV.
+- The current Signal/Evidence seam has published_at, retrieved_at and provenance but no dedicated source-declared effective cutoff or tested end-to-end legal-status/version round trip. No code change is authorised or required for this research note.
+
+### Rights and next evidence
+- The Ministry page and government PDF-host robots files were inaccessible; no terms/reuse grant was found. Manual factual citation only; no source registration, automated collection, body retention or provider transmission.
+- Next: obtain the exact Ministry notice date and its attachment, confirm ministerial approval and Gazette publication, verify the current DoTM registration state, and compare any final text with this draft. No contact or API access is authorised.
+
 ## 2026-11-29 04:50 +0545 — LiveKit reference preflight, exact-head reconciliation and D93 update
 
 ## 2026-11-30 04:40 +0545 — NCHL/Sajha digital ticketing and SET4NPL crosswalk (addendum to 2026-11-27 EV entry)

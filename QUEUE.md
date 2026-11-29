@@ -1,3 +1,15 @@
+## 2026-11-30 04:55 +0545 — regulatory and production-state follow-up
+
+Keep all existing engineering priorities and parallel Hami discovery tracks unchanged.
+
+1. Verify the final status of Digital Mobility Service Operation Standards 2082: obtain the exact Ministry notice date, ministerial approval and Gazette publication/effective date. The PDF preamble alone is not evidence of enactment.
+2. Keep scope separate: the draft applies to ride-sharing/ride-hailing; do not apply it to Sajha or SET4NPL public-bus ticketing.
+3. If a final standard is published, map only its enacted clauses to DoTM central-system/API, provider/driver/vehicle registration, fare/payment, insurance, Social Security, accident fund and EV battery-test events. No API access or source registration without permission.
+4. Reconcile the draft's annual EV battery-health/high-voltage test proposal with the separate EV battery-lifecycle evidence track; do not present it as a current requirement.
+5. Resolve Sajha/SET4NPL system identity and actual Q4 pilot outcomes independently.
+6. Inspect Hami's PGLite fallback persistence semantics before relying on production data; the deployment build log says DATABASE_URL was unset. No change until exact code and storage behaviour are verified.
+7. Continue other Hami domains/geographies. No new D-number or UNKNOWN_MAP edit until the existing projection/synchronisation path passes.
+
 ## Current queue — 2026-11-29 04:50 +0545 — preserve LiveKit priority and resolve exact blockers
 
 ## 2026-11-30 04:40 +0545 — parallel discovery queue addition

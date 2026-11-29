@@ -1,3 +1,16 @@
+## 2026-11-30 04:55 +0545 — exact-head verification and digital-mobility draft status
+
+- First docs-only commit 86b7c88c3e1fb69da2afd0fc38bb2395382516be passed exact-head CI run 46321572761 (11/11 jobs) and secret scan 46321572712. Hami Vercel deployment for that exact SHA is READY. Runtime query: zero project errors in 24h and zero warning/error events for this deployment in 30m. This is not full functional proof.
+- ForgeOS Vercel status remains “Account is blocked”; independent deploy verifier 46321572784 failed at production content fetch with HTTP 402.
+- Hami build output reports DATABASE_URL unset and PGLite fallback migration. Durable shared production storage was not verified and remains UNKNOWN.
+- New official-source status check: the 27-page Digital Mobility Service Operation Standards 2082 PDF is hosted on a Nepal government document host. Its filename contains “मस्यौदा” (draft), and the current Ministry of Infrastructure Development page (redirected from the former MoPIT domain) lists a notice seeking comments on the draft. The direct notice page timed out. The PDF preamble includes approval/effective wording but no approval date.
+- The draft's scope is app/web ride-sharing and ride-hailing, not conventional public bus e-ticketing. It proposes a DoTM central system/API, provider/vehicle/driver records and QR identification, six-monthly activity reporting, Social Security participation, a 1% fare accident fund plus 0.5% of provider daily gross revenue, and annual EV battery-health/high-voltage isolation testing for ride-hailing EVs. These are proposed clauses, not current law.
+- Kathmandu Post, 31 July 2026, reports the draft remained under review due to disagreements over fare caps, commissions and private vehicles. Ratopati, 8 August 2026, reports the DoTM information officer said no current ride-sharing companies were formally registered due to lack of a clear legal basis. The latter is a reported official statement, not a direct registry check.
+- The PDF's boilerplate approval language conflicts with its draft filename and the Ministry's current draft-feedback notice. No final Gazette/approval record surfaced in this bounded search; no-search is not proof of absence. Preserve UNKNOWN until an official approval/effective date is found.
+- Consequence: if enacted, the central API and periodic reports could connect operator, driver, vehicle, trip, payment, insurance, social-security and EV inspection evidence. It could improve passenger/driver protection and EV safety, but the current registration gap is only reported, not independently measured. Do not apply this draft to public buses.
+- Source boundary: Ministry and PDF-host robots files inaccessible; no terms/reuse grant found. Manual factual citation only. No source registration, crawling, body retention, API access or provider transmission.
+- No code, tests, schema, source registry or generated projection changed. No D-number; UNKNOWN_MAP unchanged. This is a parallel discovery, not a gate for Hami-wide progress.
+
 ## 2026-11-29 04:50 +0545 — LiveKit upstream verification, exact-head CI and D93 index recheck
 
 ## 2026-11-30 04:40 +0545 — Hami reality discovery: public transport digital payments and MRV

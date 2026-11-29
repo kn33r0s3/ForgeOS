@@ -1,3 +1,11 @@
+## 2026-11-30 04:55 +0545 — verified head and additional regulatory state
+
+Main is 86b7c88c3e1fb69da2afd0fc38bb2395382516be (only branch main). Exact-head CI passed 11/11 and secret scan passed. Hami production deployment is READY; bounded telemetry shows no runtime errors in 24h and no warning/error events for this deployment in 30m. ForgeOS deployment verification remains blocked by the Vercel account/HTTP 402. Hami build log reports DATABASE_URL unset and PGLite fallback; durable shared production persistence remains UNKNOWN.
+
+Additional finding: the Digital Mobility Service Operation Standards 2082 is still identified by the current Ministry page as a draft seeking comments. The PDF's boilerplate approval/effective wording conflicts with its draft filename and the official notice. July/August reporting says the draft remained under review and DoTM lacked a clear registration basis for existing ride-sharing platforms. The draft covers ride-hailing/ride-sharing, not public bus ticketing; its central API, driver/vehicle identity, Social Security/accident fund and annual EV battery/high-voltage inspection clauses are proposals, not current obligations.
+
+This is a documented source-status/effective-time gap and a potential future link to EV lifecycle and driver protection. No final Gazette record surfaced in this bounded search, which does not prove absence. Existing source/evidence provenance remains the only architecture seam; no code, source registry or UNKNOWN_MAP change. No new D-number, contact, collection or provider transmission. Continue Hami-wide discovery independently.
+
 ## Current continuation — 2026-11-29 04:50 +0545 — LiveKit M0 preflight and Hami-wide evidence recheck
 
 ## 2026-11-30 04:40 +0545 — current state

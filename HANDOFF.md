@@ -1,3 +1,26 @@
+## 2026-11-30 04:55 +0545 — post-commit verification and ride-hailing regulation
+
+Current main after the first documentation increment: 86b7c88c3e1fb69da2afd0fc38bb2395382516be; only branch main.
+- Exact-head CI run 46321572761 completed successfully: all 11 jobs passed.
+- Secret scan run 46321572712 passed.
+- Vercel Hami deployment for exact SHA 86b7c88c is READY; Hami runtime query found zero project runtime errors in 24h and zero warning/error events for this deployment in the prior 30m. This remains bounded telemetry, not full end-to-end proof.
+- Vercel's ForgeOS check remains failed with “Account is blocked”; independent deploy verification run 46321572784 failed fetching production content with HTTP 402.
+- Hami build log says “DATABASE_URL not set — skipping (the PGLite fallback migrates itself)”. Whether that fallback provides durable shared production persistence was not verified; treat storage durability as UNKNOWN, not a proven defect.
+- No code, tests, schema, source registry, generated projection or deployment configuration changed.
+
+Additional regulatory discovery:
+- The 27-page “Digital Mobility Service Operation Standards, 2082” PDF is a ride-sharing/ride-hailing draft. The PDF filename includes “मस्यौदा” (draft); the current Ministry of Infrastructure Development page (formerly MoPIT) lists a notice seeking opinions/comments on the draft. The direct notice page timed out. The PDF preamble contains approval/effective wording but no approval date; this conflicts with the official notice's draft status.
+- The draft defines digital mobility as app/web-based passenger-provider transport and explicitly includes ride-sharing and ride-hailing. It is not the conventional public-bus ticketing system discussed in the SET4NPL/Sajha evidence.
+- The draft proposes a Department of Transport Management central system and API integration; provider, vehicle and driver records; vehicle QR identification; six-monthly transaction/driver/vehicle/accident reporting; Social Security Fund participation and an accident fund funded by 1% of each fare plus 0.5% of provider daily gross revenue. It also proposes annual battery-health and high-voltage isolation testing for EVs used in ride-hailing. All are draft provisions, not current legal requirements.
+- The official Ministry page currently lists the draft feedback notice. Kathmandu Post (31 July 2026) reports the draft remained under review due to disagreement on fare caps, commissions and private-vehicle use. Ratopati (8 August 2026) reports the DoTM information officer said no current ride-sharing companies were formally registered because there was no clear legal basis; this is a reported official statement, not a registry query.
+- No final Gazette/ministerial approval record surfaced in this bounded search; that is not proof none exists. Treat the draft as draft until an official approval and effective date are found.
+- This creates a source-version/effective-time capability candidate directly supported by conflicting document status: PDF boilerplate versus filename and official notice. Reconcile publication, version, draft/final status, approval date, Gazette publication, effective date and amendments through existing EVIDENCE provenance. Do not apply draft rules to public buses or treat them as binding.
+- The annual battery-health/high-voltage check is only a proposed requirement for ride-hailing EVs. It may become an EV lifecycle evidence source if enacted; it is not a present requirement for all Nepal EVs.
+- MoPIT/MOID and the government PDF host robots files were inaccessible; no terms/reuse grant was found. Manual factual citation only; no source registration, crawling, body retention or provider transmission.
+- No new D-number or UNKNOWN_MAP change. No external contact or consequential action.
+
+The 30 November work remains a parallel Hami-wide discovery increment; it does not gate other domains or the settled mission.
+
 ## 2026-11-29 04:50 +0545 — LiveKit reference preflight, exact-head reconciliation and D93 update
 
 ## 2026-11-30 04:40 +0545 — current handoff
