@@ -10,7 +10,7 @@
 
 **Existing substrate only:** ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION; existing Signal/Evidence provenance (published_at, retrieved_at, provenance) and WorldSourceDocument source identity/access-basis seam. No new primitive, ledger, model, table or collector.
 
-**Open evidence gates:** official BSP Operational Plan approved 2083/04/08; current LEAF BSP and official evidence for <0.5 ha aggregation/direct cash; controlling publication dates/current status for FCPF 90-day calls; signed FCPF ERPA/amendments for 2018–2024 reporting versus 2018–2025 programme period; beneficiary-level disbursement records.
+**Open evidence gates:** official BSP Operational Plan approved 2083/04/08; current LEAF BSP and official evidence for <0.5 ha aggregation/direct cash; controlling publication date/current status for the FCPF community-group 90-day call and whether the expired private-forest 21-day call was reissued; signed FCPF ERPA/amendments for 2018–2024 reporting versus 2018–2025 programme period; beneficiary-level disbursement records.
 
 **Rights gate:** all sources remain manual-citation-only / NOT CLEARED. Current source-registry entries have expired. No automated collection until exact per-source robots/terms/purpose/fields/retention/redirect review passes.
 

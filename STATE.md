@@ -2,7 +2,7 @@
 
 Run-start main SHA bfef6f3f30bcbb7b27657f8b6bffd75da762f58c; only branch main. Exact-head CI 46535839192 passed 11/11; secrets 46535839096 passed; deploy verification 46535839107 failed at production-content fetch with HTTP 402. Production health UNKNOWN.
 
-New unassigned thread: national FRL/GCF, FCPF Terai Arc (13 districts) and LEAF (36 districts in Bagmati/Gandaki/Lumbini) are distinct. Four application paths surfaced: FCPF community/partnership/leasehold groups (90 days; NPR 1,000/ha), FCPF targeted groups (21 days; up to NPR 90 lakh/plan), FCPF private-forest development (separate 90-day call; at least 100 seedlings), and LEAF private-land carbon-rights participation (45 days; 0.5 ha/10% canopy/5 m). Several windows are at or past deadline; current acceptance/extension status is UNKNOWN.
+New unassigned thread: national FRL/GCF, FCPF Terai Arc (13 districts) and LEAF (36 districts in Bagmati/Gandaki/Lumbini) are distinct. Four application paths surfaced: FCPF community/partnership/leasehold groups (90 days; NPR 1,000/ha), FCPF targeted groups (21 days; up to NPR 90 lakh/plan), FCPF private-forest development (separate 21-day call; up to NPR 60/seedling in-kind; 100 minimum; 60/40 species mix; expired), and LEAF private-land carbon-rights participation (45 days; 0.5 ha/10% canopy/5 m). Several windows are at or past deadline; current acceptance/extension status is UNKNOWN.
 
 Open evidence: official BSP Operational Plan approved 2083/04/08; current LEAF BSP and any smallholder aggregation/direct-cash amendment; controlling publication dates and beneficiary-level disbursements; FCPF crediting versus reporting period end. AFFON <0.5 ha claim is not official until verified.
 
