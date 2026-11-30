@@ -1,3 +1,13 @@
+## 2026-12-01 05:00 +0545 — M0–M9 exact-head recheck; D95 official NAMP report
+
+All M0–M9 remain NOT MEASURABLE. Upstream LiveKit CLI v2.19.4 still lacks the required per-SSRC receiverStatsRecorder/getter and any presentation callback; the historical local patch is inaccessible on this runner, and Task 019 still prohibits Docker absent new owner authorization.
+
+Exact ForgeOS head `5326b877` CI failed only the commit-message gate because that docs-only commit omitted `[none]`; all code/test jobs and the secret scan passed. Independent deployment verification still fails HTTP 402. The follow-up commit uses the required `[agent][hami-m0-m9-tracker][none]` prefix; preserve history, no amend/force-push.
+
+New D95 evidence: official NAMP 10-year completion report (cover 2083 Jestha) reports 90 cold rooms averaging about 10 MT (~900 MT), but the broad infrastructure basket has only 46% full-capacity operation, 66% seasonal operation and 44% built-but-not-operating. These are programme-reported aggregates, not a cold-room-only denominator or current facility status. The report documents data-quality and outcome-measurement limitations. D95 remains UNKNOWN. Source remains manual-only; no ingestion or contact.
+
+Runner: Linux x86_64, Go 1.23.2, no `/workspaces`, no owner Mac checkout, no Docker CLI. No tests or LiveKit runtime were run here.
+
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness
 
 Added a grounded D95 cold-chain evidence increment across NAMP/PMAMP and separate Sudurpaschim, Koshi and Madhesh reporting. The 2026 NAMP guide's illustrative economics show electricity and occupancy can decide whether a 200 MT store is loss-making; small 1–20 MT rooms need continuous operation. PMAMP's 2025 sample reports Jaldevi at 0.1% utilization/no current revenue, with 10 MT vs 5 MT capacity discrepancy. Regional reports describe power-quality, technician, operating-procedure, handover, supply/offtake and land-use consequences. These are different programmes and dated observations, not a national failure rate. All sources remain manual-only.

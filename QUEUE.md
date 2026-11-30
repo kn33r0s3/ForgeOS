@@ -1,3 +1,12 @@
+## 2026-12-01 05:00 +0545 — preserve M0 priority; resolve exact blockers
+
+1. **P0 — LiveKit M0 owner-host preflight, read-only:** inspect `/Users/nirojpaudyal/Downloads/livekit-cli` exact HEAD/dirty tree/local patch/build, `receiverStatsRecorder` registration, `Get(ssrc)` retention, real subscriber PeerConnection/SSRC association, cleanup and flags. This runner cannot access the Mac checkout. No Docker until new explicit owner authorization.
+2. **P0 — Commit gate:** follow-up commit must retain `[agent][task-id][none]`; verify exact-head ForgeOS CI and secrets scan after push. Do not rewrite `5326b87` or force-push.
+3. **P0 — M0 evidence:** after authorization for a local room, prove real RTP and five consecutive one-second per-SSRC packet/timestamp increases for both viewers; then separately add a true presentation callback, matched frame IDs and >=300 rendered frames/subscriber over >=60s for capture-to-render. No receiver-only latency claim.
+4. **P0 — standalone hami-media CI:** verify a pinned FFmpeg binary has the WHIP muxer and `libx264`; rerun existing `check` and `loopback-integration` jobs. Do not skip the failing test.
+5. **P1 — D95:** obtain official asset/project register and dated commissioning, handover, operator, current operation, local power and throughput evidence; reconcile NAMP's 90 cold-room output with PMAMP's 87/86/25 study figures only after matching scope/cutoff. D95 remains UNKNOWN.
+6. Continue all other Hami discovery domains independently; no LiveKit experiment gates the mission. No new D-number or UNKNOWN_MAP projection edit until sync is run and checked.
+
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — parallel D95 and source-integrity follow-up
 
 Keep the existing LiveKit P0 order and all Hami-wide work unchanged. This discovery is parallel work, not a vision gate.

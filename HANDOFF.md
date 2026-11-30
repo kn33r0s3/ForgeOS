@@ -1,3 +1,46 @@
+## 2026-12-01 05:00 +0545 — Hami M0–M9 exact-head recheck; D95 official programme evidence
+
+Run-start ForgeOS main is `5326b87750dea36e25dc507253c9c0089648ff67` (only active branch: `main`). The previous main commit `4b54a3cff0e6ca2ed712971e5cc840e440b269b9` was followed by the documentation-only D95/source-integrity commit `5326b877`. The ForgeOS media code-bearing SHA remains `209b7addd319bbd1061f46f6e34cb3ad82109458`; the current `services/hami-media/main.go` blob is `febd80788f4e55a190472ce878aff93585e09058`. Standalone `kn33r0s3/hami-media` main remains `529fe2818dd29db4cc1e5382e6409d4ec56a9844`.
+
+### M0–M9: no milestone transition
+
+All M0–M9 remain **NOT MEASURABLE**. The target is still 9,000 publishers plus 10,000 viewers in one logical event with selective subscriptions; it is not 90 million simultaneous publisher-viewer deliveries. The current runner is Linux x86_64 with Go 1.23.2; `/workspaces` and `/Users/nirojpaudyal/Downloads/livekit-cli` are absent and no Docker CLI is installed. No tests or runtime were run on this runner.
+
+Rechecked upstream LiveKit CLI v2.19.4 at `297b4ccad2b1e22ba87f33215decba06e266c3c0`: `loadtester.go` subscribes in `onTrackSubscribed`, keys counters by track ID and reads RTP through `TrackRemote.ReadRTP()`/SampleBuilder. `stats.go` retains track ID, kind, start time, packet/byte/drop counters only. The upstream tag has no `receiverStatsRecorder`, no `Get(ssrc)` retention, no interval RTCStats deltas, and no decoder/presentation callback. This proves only the stock upstream boundary, not the contents of the historical local patch. The local patched checkout remains inaccessible.
+
+**M0 blocker / resumption point:** owner-host inspection of `/Users/nirojpaudyal/Downloads/livekit-cli` is still required: exact HEAD and dirty tree, local patch/build, recorder registration, per-real-SSRC getter lifetime, PeerConnection/SSRC association, cleanup and flags. A local room remains unauthorized under Task 019; do not run Docker or direct anyone to run it without new explicit owner authorization. Without an actual presentation callback and matched frame IDs, capture-to-render remains NOT VERIFIED. The 1P/2V Pion loopback test is not LiveKit M0.
+
+Standalone Hami Media CI run [46189649421](https://github.com/kn33r0s3/hami-media/actions/runs/46189649421) remains failed on its exact head `529fe281`: `check` and `loopback-integration` fail because `TestClusterDWHIPFFmpegEncoderAttempt` cannot find `ffmpeg`. This is a test-environment/tooling failure, not evidence of LiveKit capacity or a measured Hami-media capacity regression. No fix was attempted.
+
+### Exact-head verification and commit-gate correction
+
+ForgeOS CI [46327020576](https://github.com/kn33r0s3/ForgeOS/actions/runs/46327020576) on exact SHA `5326b877` failed **only** in `gate-checks` at `Commit messages must carry [agent][task-id][gates]`: commit `5326b87` omitted the required `[none]` field. Backend tests, frontend tests, lint, typecheck, build, route smoke, repository guards, secret scan job and `hami-media-go` all passed. Secrets scan [46327020612](https://github.com/kn33r0s3/ForgeOS/actions/runs/46327020612) passed. The failure is process metadata, not a code/test failure. Preserve history; do not amend, reset or force-push. This follow-up commit uses the required `[agent][hami-m0-m9-tracker][none]` prefix, so the next push range checks only the new commit.
+
+Independent deployment verification [46327020566](https://github.com/kn33r0s3/ForgeOS/actions/runs/46327020566) still fails at `Fetch production content` with HTTP 402; precondition, production-SHA and protected owner-cycle checks were skipped. Production health remains UNKNOWN. Do not bypass SSO or change deployment settings.
+
+### D95 — new official programme-level evidence (manual reading only)
+
+NAMP's official 153-page Programme Completion Report, FY2073/74–2082/83, PDF `https://pmamp.gov.np/sites/default/files/2026-07/PCR%202073-2083.pdf`, is listed on `https://pmamp.gov.np/index.php/`. Its cover is dated 2083 Jestha; the report says it was prepared Mangsir 2082–Baisakh 2083. It reports 90 cold rooms, average capacity about 10 MT, or approximately 900 MT aggregate. These are programme-reported outputs, not a facility-level inventory or verified current operating capacity.
+
+The same report says the wider basket of market/processing structures had a 46% full-capacity operation rate, 66% seasonal operation and 44% built-but-not-operating. The basket includes collection centres, warehouses, shed houses, processing centres, markets, cold chambers, industries and post-harvest centres; the report does not supply a cold-room-only denominator, and these categories are not established as mutually exclusive. It attributes low operation partly to seasonal production and unsuitable locations. It also says cold-storage construction and mobile-van budgets were allocated without sufficient feasibility, legal/operating-modality and sustainability analysis.
+
+Methodology and limits matter: the report combines primary and secondary data; questionnaires went to all 48 programme implementation units; its sample table lists 144 local governments and 672 farmers as random samples, plus purposive central, provincial/district and programme samples. It says FY2082/83 data were incomplete by the report-preparation cutoff, so previous-year data were used; FY2081/82 central agriculture statistics were also incomplete. It reports missing baselines, inconsistent figures across sources, no scientific verification system for reported area/production, and incomplete/inconsistent ARMIS entries. It explicitly cautions that activity counts have often been treated as achievements even when outcomes are not measurable.
+
+This strengthens D95's programme-level evidence for an asset-to-operation and outcome-measurement gap; it does **not** prove a specific facility failed, a national failure rate, or a current status. The 90-room output count must be reconciled with the earlier PMAMP study's 87/86/25 inventory/installed/sample figures; scope and effective cutoffs may differ, so do not call this a contradiction yet. D95 remains UNKNOWN pending stable asset IDs, dated commissioning/handover/operator status, actual operation, local power service, throughput, maintenance cost and buyer/offtake evidence.
+
+Reuse existing ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION and the current Signal/Evidence substrate. Preserve report publication date, source-effective cutoff, retrieval time, scope, denominator and whether a metric is an output or an outcome. No new model/table/collector or duplicate ledger.
+
+Rights: PMAMP/NAMP robots and terms routes were not accessible in this review and no content-reuse grant was found. Manual reading/citation only; no source registration, automated collection, body persistence, Signal/Evidence ingestion or provider transmission. No contact, spend, publishing, source-write bypass or production action occurred.
+
+### Next actions
+
+1. **P0 LiveKit:** resume on the owner Mac with read-only local CLI preflight; no Docker until explicit new authorization. Only after authorization, use the staged 1P/2V room and per-SSRC RTP proof; capture-to-render needs a real presentation callback and matched frame IDs.
+2. **P0 CI:** verify this follow-up commit's exact-head ForgeOS CI and secret scan; keep deployment verification separate and record HTTP 402 independently.
+3. **P1 standalone media:** pin a WHIP-capable FFmpeg build only through the existing workflow after proving the exact binary exposes both the WHIP muxer and `libx264`; no silent skip.
+4. **P1 D95:** locate an official facility/project register for the 90 reported cold rooms and reconcile it with the 87/86/25 PMAMP study scope; seek dated operation/handover and throughput evidence for Jaldevi plus one provincial facility.
+5. Do not edit `UNKNOWN_MAP.md` until its required projection sync can be run and checked; no new D-number. Keep the wider Hami discovery portfolio active independently of LiveKit.
+
+
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — D95 cold-chain evidence, identity correction and exact-head runtime recheck
 
 Run-start main SHA: 4b54a3cff0e6ca2ed712971e5cc840e440b269b9; only branch main. Re-read AGENTS.md, HANDOFF.md, STATE.md, QUEUE.md, docs/BRAIN.md, docs/UNKNOWN_MAP.md, docs/CAPABILITY_QUEUE.md, LOG.md, docs/ops/discovery-loop.md and docs/PUBLIC_SOURCES.md. Current code/test paths were traced at this exact head. No source code or tests were edited.

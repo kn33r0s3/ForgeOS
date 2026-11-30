@@ -1,3 +1,15 @@
+## 2026-12-01 05:00 +0545 — Current state after exact-head recheck
+
+**LiveKit M0–M9:** unchanged, all NOT MEASURABLE. Stock CLI v2.19.4 does not provide the required per-SSRC interval recorder or actual presentation timestamp; local patch is unavailable to this runner. M0's exact resumption point is owner-Mac read-only CLI preflight. Docker remains prohibited without new explicit owner authorization. No LiveKit room, RTP proof, capture-to-render sample, capacity result or latency percentile is current.
+
+**ForgeOS main:** run-start `5326b87750dea36e25dc507253c9c0089648ff67`, only branch `main`; code-bearing media SHA `209b7addd319bbd1061f46f6e34cb3ad82109458`. Exact-head CI failed only the commit-message gate (missing `[none]`); all other CI jobs and secrets scan passed. The next commit uses the required prefix and preserves history. Independent deploy verification remains HTTP 402; production health UNKNOWN.
+
+**Hami Media standalone:** `529fe281` CI fails the FFmpeg WHIP encoder test because `ffmpeg` is absent; this is separate from LiveKit M0.
+
+**D95:** new official NAMP completion report records 90 cold rooms (~900 MT nominal aggregate) but only broad-basket operating ratios and significant data-quality limitations. No facility-level current status; D95 remains UNKNOWN. Source is manual-only / NOT CLEARED for ingestion.
+
+No code, tests, source registry, UNKNOWN_MAP/projections, deployment configuration or production data changed. No Docker, Cloud, paid infrastructure, contact, spend, publishing or source ingestion.
+
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness; D96 and source-time corrections
 
 Run-start main SHA: 4b54a3cff0e6ca2ed712971e5cc840e440b269b9; only branch: main. This is a documentation-only continuation. No code, tests, source registry, projection, deployment configuration or production data changed.

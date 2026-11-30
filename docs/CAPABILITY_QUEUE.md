@@ -1,3 +1,25 @@
+## 2026-12-01 05:00 +0545 — M0–M9 recheck and D95 official NAMP completion-report evidence
+
+### Capacity tracker — no qualifying milestone change
+
+Run-start main SHA `5326b87750dea36e25dc507253c9c0089648ff67`; only branch `main`; code-bearing ForgeOS media SHA `209b7addd319bbd1061f46f6e34cb3ad82109458`; standalone hami-media main `529fe2818dd29db4cc1e5382e6409d4ec56a9844`. All M0–M9 remain NOT MEASURABLE. Stock LiveKit CLI v2.19.4 has track-level packet counters but no per-SSRC RTCStats recorder/getter or actual presentation callback. Local patch inaccessible; no Docker or room authorization. No latency or capacity result.
+
+ForgeOS exact-head CI `46327020576` failed only the commit-message gate: `5326b87` omitted the required `[none]` segment. All other CI jobs, including `hami-media-go`, passed; secret scan `46327020612` passed. The independent deploy verifier `46327020566` failed HTTP 402 at production-content fetch. The follow-up uses the required `[agent][hami-m0-m9-tracker][none]` prefix and does not rewrite history.
+
+Standalone Hami Media CI `46189649421` remains failed because the workflow's `TestClusterDWHIPFFmpegEncoderAttempt` cannot find `ffmpeg`; not a LiveKit capacity result.
+
+### D95 — official programme-level cold-chain evidence
+
+NAMP's 153-page official completion report for FY2073/74–2082/83 (cover 2083 Jestha; prepared Mangsir 2082–Baisakh 2083) reports 90 cold rooms averaging ~10 MT (~900 MT nominal aggregate). The report's broader market/processing infrastructure basket shows 46% full-capacity operation, 66% seasonal operation and 44% built-but-not-operating; the denominator is not cold-room-only and the categories are not shown to be mutually exclusive. It also documents insufficient feasibility/operating/sustainability analysis for some cold-storage and mobile-van investments.
+
+The report acknowledges that FY2082/83 data were incomplete and previous-year data were used; it also records incomplete FY2081/82 central statistics, missing baselines, inconsistent reports, no scientific verification of reported area/production and incomplete/inconsistent ARMIS entries. It warns that activity counts have often been treated as achievements even when outcomes are not measurable.
+
+This is programme-level self-reporting, not an independent facility census or current operation proof. Reconcile 90 against the PMAMP study's 87/86/25 only after matching scope and cutoff. D95 remains UNKNOWN pending stable asset IDs and dated operation/throughput/offtake evidence.
+
+Use existing six primitives and existing Signal/Evidence seams only. Preserve publication date, effective cutoff, retrieval time, denominator, source scope and output-versus-outcome semantics. Rights remain manual-only / NOT CLEARED; no ingestion or provider transmission.
+
+Next: official asset-level register and dated commissioning/handover/current-operation records for Jaldevi plus one provincial facility; keep source rights and owner-action gates intact.
+
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — D95 cold-chain operational readiness and source-time integrity
 
 ### D95 evidence delta — existing capability substrate only
