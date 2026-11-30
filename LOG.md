@@ -1,3 +1,11 @@
+## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness
+
+Added a grounded D95 cold-chain evidence increment across NAMP/PMAMP and separate Sudurpaschim, Koshi and Madhesh reporting. The 2026 NAMP guide's illustrative economics show electricity and occupancy can decide whether a 200 MT store is loss-making; small 1–20 MT rooms need continuous operation. PMAMP's 2025 sample reports Jaldevi at 0.1% utilization/no current revenue, with 10 MT vs 5 MT capacity discrepancy. Regional reports describe power-quality, technician, operating-procedure, handover, supply/offtake and land-use consequences. These are different programmes and dated observations, not a national failure rate. All sources remain manual-only.
+
+Corrected the D96 label mismatch: canonical D96 is the global connection-delay question; Nepal cross-border export approvals are a separate unassigned evidence thread. Found the OpenAlex retrieval-as-publication fallback across BaseCollector/ObserverEngine/Evidence/freshness assessment; no code edit due the existing safety block.
+
+Run-start exact-head ForgeOS CI 46325494922 passed 11/11, secrets scan 46325494921 passed; independent deploy verifier 46325494919 failed on HTTP 402. Vercel exact-SHA deployment is READY but project is SSO-protected/live=false, DATABASE_URL is unset (PGLite fallback), and durable shared persistence/public health remain UNKNOWN. No external action or source ingestion.
+
 ## 2026-11-30 05:25 +0545 — LiveKit M0 source inspection and D96 approval-total reconciliation
 
 Run-start main `bcfd5c5ed7d8e382862b0c018e0b6e497d3337e0`, only branch `main`; current ForgeOS code-bearing media SHA remains `209b7addd319bbd1061f46f6e34cb3ad82109458`. Re-read all canonical continuity files and inspected current Compose, Pion code/tests, standalone hami-media workflow, LiveKit upstream source and exact-head workflows.

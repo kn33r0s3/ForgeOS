@@ -1,3 +1,23 @@
+## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — D95 cold-chain operational readiness and source-time integrity
+
+### D95 evidence delta — existing capability substrate only
+
+- NAMP's 2083 Asar guide (34 pages) says most stores are partial or closed, but gives no denominator. It explicitly notes federal/Lumbini subsidy procedures and operating modalities are not uniform and calls for an integrated standard. Its 200 MT model assumes 80–90% utilization, about NPR 9 lakh rent revenue, NPR 11 lakh operating cost including NPR 6.4 lakh electricity, and a NPR 2 lakh loss; a hypothetical 50% electricity subsidy yields NPR 1.2 lakh profit. The 1,000 MT model assumes about NPR 41 lakh revenue and NPR 35 lakh operating cost; its hypothetical subsidy scenario yields NPR 11.75 lakh profit. These are model assumptions, not measured results or universal entitlements. It says 1–20 MT cold rooms generally struggle to profit unless operated continuously.
+- PMAMP's FY2081/82 study (publication year 2082) surveyed 25 facilities and held five FGDs; inventory/installed/sample denominators 87/86/25 remain unresolved. The Jaldevi fish facility is reported at 0.1% utilization, no current revenue and 0.1% spoilage in the study observation; main text says 10 MT plus a 500 kg/batch blast freezer, Annex I says 5 MT. Average energy is reported at 18.6 kWh/day. Survey dates and current operation are UNKNOWN.
+- Separate provincial reporting provides independent mechanism evidence: Sudurpaschim (Kathmandu Post 11 Jun; Equity Nepal 14 Sep), Koshi (Ratopati 9 May) and Madhesh (Nepal News 22 Sep) describe unfinished/idle or underutilized facilities, low/no three-phase power or voltage, technician shortages, missing operating procedures, insufficient supply/offtake, handover ambiguity and land/rent consequences. The reports do not share a national denominator or the same assets.
+- The overlooked link is local distribution service and operating economics: national MW generation/export approval does not prove a facility has a three-phase feeder, adequate transformer, stable voltage or affordable energy. A 1,000 MT store may be technically “operational” while only some chambers run and rent fails to cover electricity; a small 5/10 MT facility may need continuous, multi-commodity throughput. Do not infer a national power surplus solves local cold-chain constraints.
+- Reuse existing ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION and existing graph/Signal/Evidence substrate. Candidate capability: reconcile facility identity, owner/operator/handover, commissioning/energization, local power service, rated capacity, occupancy/throughput, crop-specific SOP, maintenance, spoilage, rent/tariff and buyer/offtake. No new model/table/collector, duplicate ledger or dashboard. D95 remains UNKNOWN until dated asset-level and outcome evidence exists.
+
+### D96 identity correction
+
+docs/UNKNOWN_MAP.md and src/lib/unknowns.ts define D96 as the global grid-connection-delay question. Nepal cross-border electricity export approvals/dispatch in the 05:07/05:25 notes are not direct evidence for that question. Treat the Nepal trade work as a separate unassigned evidence thread; no new D-number or projection edit.
+
+### Existing source-time integrity seam
+
+OpenAlex sets published_at=null when it has only publication_year, but sets timestamp=retrieved_at. BaseCollector.normalize uses raw_item.timestamp as a published_at fallback; ObserverEngine repeats that fallback; Evidence copies Signal.published_at; collector_runner sends it to research_evidence_assessment, which computes publication_age_days from published_at and retrieved_at. The source provenance still says publication date is unknown, so structured fields can contradict provenance and show age 0 on retrieval day. Existing OpenAlex persistence tests do not assert Signal/Evidence published_at remains null. This is a regression candidate in the existing path, not a new capability or schema. The source-edit safety block remains binding; no code change was attempted.
+
+Exact-head checks at run start: ForgeOS CI 46325494922 success 11/11; secrets scan 46325494921 success; independent deploy verifier 46325494919 failed HTTP 402. Vercel deployment READY for the exact SHA but project live=false/SSO-protected; DATABASE_URL unset and PGLite fallback, so durable shared persistence UNKNOWN. No runtime errors/warnings returned in the 30-minute query. Vercel connector says Hobby, conflicting with older Pro note. No deployment change, source ingestion, external contact or spend.
+
 ## 2026-11-30 05:25 +0545 — M0 upstream instrumentation boundary and D96 approval-total reconciliation
 
 ### LiveKit source inspection — not a runtime result

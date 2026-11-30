@@ -1,3 +1,14 @@
+## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — parallel D95 and source-integrity follow-up
+
+Keep the existing LiveKit P0 order and all Hami-wide work unchanged. This discovery is parallel work, not a vision gate.
+
+1. **P1 — D95 asset-to-operation evidence.** Obtain an official asset/project register and dated commissioning, handover, operator and current-operation status for the Jaldevi fish facility and one Sudurpaschim or Madhesh programme facility. Resolve stable asset IDs and the 10 MT / 5 MT Jaldevi discrepancy. Do not treat the 2025 study observation as current.
+2. **P1 — local energy-service evidence.** For each selected facility, distinguish national generation/export from local three-phase connection, transformer capacity, voltage quality, outage history, tariff, backup power and actual energy use. A national MW approval is not evidence of a local feeder connection.
+3. **P1 — operating economics and market match.** Compare actual throughput, occupancy days, commodity-specific SOP, spoilage, maintenance, electricity, labour, rent, buyer/offtake and seasonal supply against the NAMP guide's explicitly illustrative models. Do not copy the model's assumed 80–90% occupancy or 50% electricity subsidy into a facility forecast.
+4. **P1 — source-time integrity regression.** When the normal code-edit path is authorized, correct the existing OpenAlex → BaseCollector → ObserverEngine → Evidence → research_evidence_assessment path so a missing publication date stays null. Add a pipeline test asserting Signal/Evidence published_at remains null when only publication_year is present and timestamp is retrieval time. No new model or table.
+5. **Identity correction.** D96 in UNKNOWN_MAP is the global connection-delay question. The Nepal cross-border electricity-trade approvals in the 05:07 / 05:25 notes are a separate unassigned thread, not D96. Do not create a new D-number or edit the projection.
+6. **Rights and action boundary.** PMAMP/NAMP and the four media sources remain manual-citation-only; no collector, registration, body persistence, provider transmission, contact, spend or public claim. Continue only with public records and exact source-scope/cutoff review.
+
 ## 2026-11-30 05:25 +0545 — LiveKit M0 and D96 follow-up
 
 Keep LiveKit capacity as the active engineering priority, while Hami-wide discovery continues independently.
