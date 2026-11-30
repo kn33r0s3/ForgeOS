@@ -6,6 +6,8 @@
 4. **P0 — standalone hami-media CI:** verify a pinned FFmpeg binary has the WHIP muxer and `libx264`; rerun existing `check` and `loopback-integration` jobs. Do not skip the failing test.
 5. **P1 — D95:** obtain official asset/project register and dated commissioning, handover, operator, current operation, local power and throughput evidence; reconcile NAMP's 90 cold-room output with PMAMP's 87/86/25 study figures only after matching scope/cutoff. D95 remains UNKNOWN.
 6. Continue all other Hami discovery domains independently; no LiveKit experiment gates the mission. No new D-number or UNKNOWN_MAP projection edit until sync is run and checked.
+7. **P1 — Forest-carbon benefit-access reconciliation (parallel, unassigned):** obtain the official BSP Operational Plan approved 2083/04/08 and current LEAF BSP/amendments; verify the <0.5 ha aggregation/direct-cash claim; resolve controlling publication dates and current status for the FCPF 90-day group/private-forest calls. Keep national FRL/GCF, FCPF 13-district TAL and LEAF 36-district scopes separate. No contact, application, ingestion, provider transmission or new D-number.
+
 
 ## 2026-11-30 05:36 +0545 — D95 cold-chain operational readiness — parallel D95 and source-integrity follow-up
 

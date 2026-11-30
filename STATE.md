@@ -1,3 +1,13 @@
+## 2026-12-01 05:18 +0545 — forest-carbon discovery
+
+Run-start main SHA bfef6f3f30bcbb7b27657f8b6bffd75da762f58c; only branch main. Exact-head CI 46535839192 passed 11/11; secrets 46535839096 passed; deploy verification 46535839107 failed at production-content fetch with HTTP 402. Production health UNKNOWN.
+
+New unassigned thread: national FRL/GCF, FCPF Terai Arc (13 districts) and LEAF (36 districts in Bagmati/Gandaki/Lumbini) are distinct. Four application paths surfaced: FCPF community/partnership/leasehold groups (90 days; NPR 1,000/ha), FCPF targeted groups (21 days; up to NPR 90 lakh/plan), FCPF private-forest development (separate 90-day call; at least 100 seedlings), and LEAF private-land carbon-rights participation (45 days; 0.5 ha/10% canopy/5 m). Several windows are at or past deadline; current acceptance/extension status is UNKNOWN.
+
+Open evidence: official BSP Operational Plan approved 2083/04/08; current LEAF BSP and any smallholder aggregation/direct-cash amendment; controlling publication dates and beneficiary-level disbursements; FCPF crediting versus reporting period end. AFFON <0.5 ha claim is not official until verified.
+
+All sources manual-citation-only / NOT CLEARED; five registry entries expired by 27 Oct 2026. Existing Signal/Evidence provenance seam is sufficient for future bounded work; no new model/table/primitive/collector. No code, registry, UNKNOWN_MAP, projection, deployment or production change. No contact, application, spend, publishing, source ingestion or provider transmission. Hami-wide discovery continues independently of LiveKit or any one experiment.
+
 ## 2026-12-01 05:00 +0545 — Current state after exact-head recheck
 
 **LiveKit M0–M9:** unchanged, all NOT MEASURABLE. Stock CLI v2.19.4 does not provide the required per-SSRC interval recorder or actual presentation timestamp; local patch is unavailable to this runner. M0's exact resumption point is owner-Mac read-only CLI preflight. Docker remains prohibited without new explicit owner authorization. No LiveKit room, RTP proof, capture-to-render sample, capacity result or latency percentile is current.
