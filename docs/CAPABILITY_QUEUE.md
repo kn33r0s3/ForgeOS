@@ -31,3 +31,31 @@
 **What this supports:** online measurement can select a better deterministic operating policy for one defined workload class and preserve a choice for later use. This is TEST evidence, not neural-weight learning, general intelligence, continuous observation, universal optimization, production integration or improved FFmpeg/WebRTC performance.
 
 **Next rung:** measure policy-selection overhead and repeat on additional held-out, real workload classes across environments; reject any policy that worsens a class or violates size/latency/resource bounds. Keep it in shadow/test mode until matched evidence supports a real integration.
+
+
+## Evidence increment — GB grid-connection delivery and data reconciliation (D96, OBSERVED/REPORTED, 2026-12-02)
+
+**State:** RESEARCH ONLY. No build, source ingestion, provider transmission, external contact, publishing or customer-specific advice is authorized.
+
+**New source evidence:** Ofgem's 19 Nov 2026 inquiry says most projects in the reformed queue are delayed relative to pre-reform dates and requests better connection-date, reason, Construction Planning Assumption and milestone data. NESO's 30 Nov update estimates ~121 DNO Gate 2 Phase 1 offers across 26 England/Wales GSPs need extra time beyond November; 24 GSPs are expected by 29 Jan 2027 and two may require further extension. The 24 Nov NESO webinar deck describes a one-off 12-month April 2027 securities-trigger deferral for the 1 Apr 2030–31 Mar 2031 cohort, request by 5pm 4 Dec 2026; full liability remains and a later gated modification application is expected. The 121-offer population is not shown to be the same as the 2030/31 cohort.
+
+**Source boundaries:** Ofgem qualitatively corroborates delay pressure but not the 121 count. “Delayed versus pre-reform” and “progressing in line with the current programme” use different baselines. No root cause, individual project impact, licence breach, actual generation delay or operational coordination failure is established. The TEC Register is a transmission-contract dataset and must not be used as the DNO-offer count; its aggregate stage/technology fields can duplicate entries and its Gate field is blank until countersignature. Webinar query/complaint figures lack a comparable denominator/status definition.
+
+**Affected entities and consequence:** project developers, DNOs/iDNOs, NESO, transmission owners, investors and local authorities; connection-date uncertainty can affect project financing and construction sequencing, but project-specific loss and delivered-energy effects remain UNKNOWN.
+
+**Reusable capability candidate:** project-specific reconciliation of ENTITY, RELATION, EVENT, EVIDENCE, CAPABILITY and ACTION across project identity, GSP, DNO/TO, Gate status, original/revised offer dates, network assessments/works, milestones, securities and source versions/times. Reuse Signal/Evidence provenance and WorldSourceDocument. No new model, table, primitive, ledger or collector.
+
+**Rights:** Ofgem robots/terms remain inaccessible via the available browser; NESO general website terms restrict commercial copying and its robots routes were inaccessible. The NESO Open Data Licence applies only to datasets explicitly marked; it does not automatically cover the timeline page or webinar PDF. The TEC dataset is individually marked but API/redirect/robots/rate-limit/field review remains NOT CLEARED. Manual citation only.
+
+**Next rung:** monitor the Ofgem December RIIO-3 incentive-baseline consultation and February 2027 Infrastructure Progress Report; compare project-level offer and works data only after exact source rights and field scope are cleared. No customer contact or 4 Dec request was made.
+
+## Observed production persistence gap — Vercel web/API deployment (2026-12-02)
+
+**State:** production DB-backed paths are NOT READY; no configuration change or paid resource is authorized.
+
+**Observed:** exact production SHA d019f76 deploys READY, but live /api/health returns HTTP 200 with status=degraded, ready=false, db=not_configured. The build skipped PostgreSQL migrations because DATABASE_URL was unset. Vercel FastAPI uses /tmp/forge.db, explicitly documented in backend/app/database.py as per-instance ephemeral. The web database chooses unavailable without durable PostgreSQL; deployed auth requires a durable PostgreSQL URL; personal-context functions call getSql; scheduled intelligence returns 503 on Vercel+SQLite. Runtime logs show a 132-claim startup sync per observed API instance, not durable knowledge persistence.
+
+**Existing seam:** backend/app/database.py, backend/app/main.py health/readiness, backend/app/api/scheduled.py, src/lib/db.ts, src/lib/auth/server.ts, src/lib/system/personal-context.ts and scripts/migrate.mjs. No new model, table or primitive is required.
+
+**Next rung:** verify an already-provisioned owner-approved PostgreSQL endpoint; otherwise obtain explicit owner approval before provisioning/spend. After authorization, configure both web/API database paths, migrate, then verify health readiness, auth, personal-context writes across distinct serverless instances and scheduled intelligence. Do not treat HTTP 200 alone as ready. This blocks dependent production persistence, not unrelated Hami-wide work.
+

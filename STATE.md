@@ -1,3 +1,17 @@
+## 2026-12-02 05:30 +0545 — production persistence blocker and D96 evidence update
+
+Run-start ForgeOS main: d019f76e7a1af58815e38b89ea9291599ab869f7 (only branch main). Standalone hami-media main: a3a49565e2f3881eec0859edbd15def3fc482d5c (only branch main).
+
+**Production state:** exact-SHA Vercel deployment is READY and the homepage returns HTTP 200, but live /api/health returns HTTP 200 with status=degraded, ready=false, ok=false, db=not_configured. Build logs show DATABASE_URL unset. FastAPI uses per-instance /tmp/forge.db on Vercel; the web database selects unavailable, not PGLite. Deployed auth and personal-context persistence are therefore unavailable; /scheduled/intelligence explicitly returns 503 on Vercel+SQLite. This is a DB-backed production readiness blocker, not a Hami mission or research gate. No database was provisioned and no environment variables changed.
+
+**Verification:** ForgeOS CI 46770124191 passed 11/11; secret scan 46770124318 passed. Production verifier 46770124405 failed its production-content fetch with HTTP 402, separate from Vercel exact-SHA deployment READY. Vercel runtime-error query found no clusters in the selected 24h window; 50m logs showed /tmp/forge.db and per-instance 132-claim startup sync. See HANDOFF for exact evidence and timestamps.
+
+**D96:** Ofgem 19 Nov urgent inquiry says most reformed-queue projects are delayed versus pre-reform dates; NESO 30 Nov quantifies approximately 121 DNO Gate 2 Phase 1 offers across 26 GSPs in England/Wales needing more time, with 24 GSPs expected by 29 Jan 2027 and two potentially later. NESO 24 Nov webinar slide 16 describes a 12-month April 2027 securities-trigger deferral for the 1 Apr 2030–31 Mar 2031 connection cohort, request by 5pm 4 Dec 2026; full liability remains. Different baselines explain Ofgem/NESO wording; no project-level cause or operational failure is proven. All sources manual-only / NOT CLEARED for automated ingestion. Existing D96 remains; no projection edit.
+
+**Standalone hami-media:** exact main a3a49565 CI 46634202707 fails both jobs at FFmpeg WHIP encoder exit 234 / offers=0; stderr is not captured. Other checks pass, and local TURN relay publisher/viewer pairs succeeded within the same loopback test. No remote TURN proof.
+
+No code, tests, source registration, UNKNOWN_MAP/projection, production config/data, contact, spend, publishing, ingestion or provider transmission changed. Hami-wide discovery continues independently of LiveKit M0 or any one experiment. Full handoff and next actions are in HANDOFF.md and QUEUE.md.
+
 ## 2026-12-02 05:03 +0545 — current state after LiveKit and capability recheck
 
 Run-start ForgeOS `main`: `7c8899f9732efaeb2197102b09979f608db5a95f` (only branch `main`). Standalone `kn33r0s3/hami-media` `main`: `a3a49565e2f3881eec0859edbd15def3fc482d5c`. Current ForgeOS Pion media code is not the LiveKit baseline; root Compose has no LiveKit service/profile.

@@ -1194,3 +1194,39 @@ Public visibility or a readable PDF does not authorize automated collection, ret
 - **Kathmandu Post LEAF report:** https://kathmandupost.com/national/2026/01/24/nepal-signs-leaf-coalition-deal-that-could-bring-up-to-55-million-in-climate-finance . Published 24 Jan 2026; independent report on up-to-US$55m LEAF deal and initial one-million-credit purchase guarantee. Terms not reviewed; manual citation only.
 - **UN-REDD blog:** https://www.un-redd.org/post/turning-point-jurisdictional-redd-nepal . Search-index metadata says 26 Jan 2026; direct open returned 403, so body not reviewed. Not primary evidence and not cleared for ingestion.
 
+
+
+## 2026-12-02 — D96 GB connections reform update (manual citation only; NOT CLEARED)
+
+### Ofgem — Phase 1 connection delays inquiry
+- Exact page: https://www.ofgem.gov.uk/news/grid-connections-delays-inquiry-phase-1-projects-drive-delivery-and-accountability
+- Publication date: 19 November 2026. No separate source-effective data cutoff is stated.
+- The regulator says the majority of projects in the reformed queue were delayed relative to their pre-reform position and has opened an urgent inquiry into delayed protected and Phase 1 offers. It requests updated connection dates, reasons for date changes, Construction Planning Assumptions, queue transparency and milestone monitoring; a December RIIO-3 connections-incentive baseline consultation and February 2027 Infrastructure Progress Report are planned.
+- Exact Ofgem robots and terms routes remain inaccessible through the available browser; this is a tool-level retrieval failure, not an HTTP allow/deny decision. Manual citation only. No automated collection, body persistence or provider transmission.
+
+### NESO — Connections Reform Timeline
+- Exact page: https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline
+- The page carries “Connections Reform Timeline Update - 30 November 2026”. No separate source-effective cutoff is stated.
+- It estimates approximately 121 DNO Gate 2 Phase 1 offers across 26 Grid Supply Points in England and Wales will need extra time beyond the end of November; offers for 24 GSPs are expected by 29 January 2027 and two may need further extension. The stated reason is the location and complexity of required technical assessments. Affected customers are to be contacted by their DNO.
+- This general timeline page is not covered by the NESO Open Data Licence for individually marked datasets. General NESO website terms restrict commercial copying beyond reasonable personal use; www.neso.energy/robots.txt was inaccessible. Manual citation only; no automated collection or source registration.
+
+### NESO — Connections Reform customer webinar
+- Exact PDF: https://www.neso.energy/document/390631/download
+- Webinar held 24 November 2026; PDF reviewed 2 December. Slide 16 states a one-off 12-month deferral of the April 2027 Wider Works Cancellation Security trigger for customers due to connect from 1 April 2030 through 31 March 2031. Request by 5pm Friday 4 December 2026 through the Connections Portal; full liability remains, no charge to request, and a later gated modification application is expected. No separate underlying data cutoff is stated.
+- This is an official NESO presentation, not an independent legal opinion or a waiver. It is not established that the affected 2030/31 cohort is the same population as the ~121 delayed DNO offers. The PDF is general website content, not a dataset individually marked under the NESO Open Data Licence. Manual citation only; no request or external contact made.
+
+### Ofgem — Transforming Connections Data consultation
+- Exact page: https://www.ofgem.gov.uk/consultation/transforming-connections-data
+- Published 25 September 2026; closed 7 November 2026; status shown 2 December 2026 as “Closed (awaiting decision)”. Proposals include a demand-capacity register, distribution-works report and improvements to connection/reinforcement datasets, interoperability, data standards, data quality and publication governance. It says draft policy changes are intended from early 2027.
+- This is consultation status, not an enacted data standard or final requirement. Existing Ofgem robots/terms limitations remain; manual citation only.
+
+### NESO — TEC Register current file metadata
+- Exact dataset page: https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register
+- The page retrieved 2 December 2026 links tec-register-01-december-2026.csv, shows twice-weekly updates and “Last Changed” about four hours before retrieval. It says the Gate field remains blank until agreements are countersigned, aggregate capacity across stages and technology types may cause duplicate entries, and corrections may take longer under temporary Connections Reform governance. No source-declared effective data cutoff was found.
+- This is a transmission TEC contract register, not the DNO Gate 2 Phase 1 offer population. The exact dataset page marks this dataset with the NESO Open Data Licence: https://www.neso.energy/data-portal/neso-open-licence . The licence allows reuse with attribution for covered datasets, subject to exclusions. The API/redirect/robots/rate-limit/field scope remains NOT CLEARED for automated collection; the licence does not automatically extend to the general timeline page or webinar PDF. No source registry entry, collector run, Signal/Evidence write, body persistence or provider transmission occurred.
+
+### Scope and contradiction note
+- Ofgem's “majority delayed” comparison is against pre-reform dates; NESO's “majority progressing in line” comparison is against the current revised programme. These statements use different baselines and are not, by themselves, contradictory.
+- Ofgem qualitatively corroborates delay pressure but does not independently verify NESO's approximately 121-offer count. The NESO webinar's 3,519 queries/complaints estimate for 18 June versus 718 for 24 November has no denominator/status definition in the deck; no reduction or service improvement is inferred.
+- No Ofgem/NESO source registration was added. All new pages/PDFs remain manual-citation-only for Hami. Do not use the TEC dataset to infer DNO offer counts or infer a project-specific delay cause.
+
