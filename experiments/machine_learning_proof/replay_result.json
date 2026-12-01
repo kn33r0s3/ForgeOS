@@ -1,0 +1,48 @@
+{
+  "evidence_label": "PERSISTED_POLICY_REPLAY",
+  "policy_loaded_from": "experiments/machine_learning_proof/experience.json",
+  "retrained": false,
+  "learned_level": 3,
+  "host": "Linux-6.18.56-x86_64-with-glibc2.43",
+  "cpu_count": 2,
+  "cases": [
+    {
+      "seed": 20261220,
+      "baseline_seconds": 0.286179108,
+      "learned_seconds": 0.270125517,
+      "speedup": 1.0594301167038582,
+      "time_reduction_percent": 5.609630665282539
+    },
+    {
+      "seed": 20261221,
+      "baseline_seconds": 0.2843009,
+      "learned_seconds": 0.262512282,
+      "speedup": 1.083000375578618,
+      "time_reduction_percent": 7.6639286052207485
+    },
+    {
+      "seed": 20261222,
+      "baseline_seconds": 0.312020178,
+      "learned_seconds": 0.287440455,
+      "speedup": 1.085512399428953,
+      "time_reduction_percent": 7.877606877078314
+    },
+    {
+      "seed": 20261223,
+      "baseline_seconds": 0.287561463,
+      "learned_seconds": 0.262920869,
+      "speedup": 1.093718669399347,
+      "time_reduction_percent": 8.56880951395077
+    },
+    {
+      "seed": 20261224,
+      "baseline_seconds": 0.314006109,
+      "learned_seconds": 0.278871511,
+      "speedup": 1.1259884807666853,
+      "time_reduction_percent": 11.18914473093896
+    }
+  ],
+  "median_speedup": 1.085512399428953,
+  "improved_cases": 5,
+  "total_cases": 5
+}

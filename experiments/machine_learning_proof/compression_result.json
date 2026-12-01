@@ -1,0 +1,74 @@
+{
+  "evidence_label": "LOCAL_SANDBOX_EXPERIMENT",
+  "training": {
+    "task": "zlib compression",
+    "input_class": "high-entropy bytes",
+    "baseline_level": 6,
+    "learned_level": 3,
+    "size_tolerance": 1.03,
+    "training_trials": {
+      "1": {
+        "median_seconds": 0.27288926,
+        "output_bytes": 8002441
+      },
+      "3": {
+        "median_seconds": 0.252121619,
+        "output_bytes": 8002441
+      },
+      "6": {
+        "median_seconds": 0.319582133,
+        "output_bytes": 8002451
+      },
+      "9": {
+        "median_seconds": 0.292553739,
+        "output_bytes": 8002451
+      }
+    }
+  },
+  "heldout": [
+    {
+      "baseline_seconds": 0.294147401,
+      "learned_seconds": 0.267751235,
+      "speedup": 1.098584665725258,
+      "time_reduction_percent": 8.97378862103222,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    },
+    {
+      "baseline_seconds": 0.300641221,
+      "learned_seconds": 0.288621471,
+      "speedup": 1.041645377103632,
+      "time_reduction_percent": 3.9980379137696476,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    },
+    {
+      "baseline_seconds": 0.305021102,
+      "learned_seconds": 0.257159323,
+      "speedup": 1.186117222745994,
+      "time_reduction_percent": 15.691300925140583,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    },
+    {
+      "baseline_seconds": 0.30756744,
+      "learned_seconds": 0.254983589,
+      "speedup": 1.2062244523509316,
+      "time_reduction_percent": 17.096689753635818,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    },
+    {
+      "baseline_seconds": 0.279934831,
+      "learned_seconds": 0.271813759,
+      "speedup": 1.0298773396529939,
+      "time_reduction_percent": 2.9010580680472797,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    }
+  ],
+  "median_speedup": 1.098584665725258,
+  "improved_cases": 5,
+  "total_cases": 5,
+  "all_constraints_passed": true
+}

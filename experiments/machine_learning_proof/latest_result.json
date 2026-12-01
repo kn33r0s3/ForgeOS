@@ -1,0 +1,114 @@
+{
+  "evidence_label": "LOCAL_EXPERIMENT_NOT_PRODUCTION_EVIDENCE",
+  "learning": "online measured policy selection; no pretrained dataset; held-out input",
+  "training": {
+    "repetitive": {
+      "level": 6,
+      "baseline_seconds": 0.065983694,
+      "baseline_bytes": 23347,
+      "trials": {
+        "1": {
+          "seconds": 0.032243377,
+          "bytes": 50489
+        },
+        "3": {
+          "seconds": 0.033556748,
+          "bytes": 50489
+        },
+        "6": {
+          "seconds": 0.060422916,
+          "bytes": 23347
+        },
+        "9": {
+          "seconds": 0.061908304,
+          "bytes": 23347
+        }
+      }
+    },
+    "mixed": {
+      "level": 6,
+      "baseline_seconds": 0.511293172,
+      "baseline_bytes": 5473478,
+      "trials": {
+        "1": {
+          "seconds": 0.337119512,
+          "bytes": 5657466
+        },
+        "3": {
+          "seconds": 0.341190911,
+          "bytes": 5645284
+        },
+        "6": {
+          "seconds": 0.49461429,
+          "bytes": 5473478
+        },
+        "9": {
+          "seconds": 0.503282222,
+          "bytes": 5473478
+        }
+      }
+    },
+    "incompressible": {
+      "level": 3,
+      "baseline_seconds": 0.330611792,
+      "baseline_bytes": 8002451,
+      "trials": {
+        "1": {
+          "seconds": 0.305335153,
+          "bytes": 8002441
+        },
+        "3": {
+          "seconds": 0.298106012,
+          "bytes": 8002441
+        },
+        "6": {
+          "seconds": 0.311437561,
+          "bytes": 8002451
+        },
+        "9": {
+          "seconds": 0.313217428,
+          "bytes": 8002451
+        }
+      }
+    }
+  },
+  "heldout": {
+    "repetitive": {
+      "baseline_seconds": 0.061407162,
+      "learned_seconds": 0.063538966,
+      "baseline_bytes": 23340,
+      "learned_bytes": 23340,
+      "learned_level": 6,
+      "speedup": 0.9664488717049629,
+      "time_reduction_percent": -3.4715885420661508,
+      "size_change_percent": 0.0,
+      "constraint_passed": true
+    },
+    "mixed": {
+      "baseline_seconds": 0.479542128,
+      "learned_seconds": 0.473307502,
+      "baseline_bytes": 5473817,
+      "learned_bytes": 5473817,
+      "learned_level": 6,
+      "speedup": 1.0131724639344508,
+      "time_reduction_percent": 1.300120601708643,
+      "size_change_percent": 0.0,
+      "constraint_passed": true
+    },
+    "incompressible": {
+      "baseline_seconds": 0.3190742,
+      "learned_seconds": 0.293505714,
+      "baseline_bytes": 8002451,
+      "learned_bytes": 8002441,
+      "learned_level": 3,
+      "speedup": 1.0871140995912605,
+      "time_reduction_percent": 8.013335456141546,
+      "size_change_percent": -0.00012496171485354424,
+      "constraint_passed": true
+    }
+  },
+  "median_speedup": 1.0131724639344508,
+  "improved": 2,
+  "total": 3,
+  "all_constraints_passed": true
+}

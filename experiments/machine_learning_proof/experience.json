@@ -1,0 +1,25 @@
+{
+  "task": "zlib compression",
+  "input_class": "high-entropy bytes",
+  "baseline_level": 6,
+  "learned_level": 3,
+  "size_tolerance": 1.03,
+  "training_trials": {
+    "1": {
+      "median_seconds": 0.27288926,
+      "output_bytes": 8002441
+    },
+    "3": {
+      "median_seconds": 0.252121619,
+      "output_bytes": 8002441
+    },
+    "6": {
+      "median_seconds": 0.319582133,
+      "output_bytes": 8002451
+    },
+    "9": {
+      "median_seconds": 0.292553739,
+      "output_bytes": 8002451
+    }
+  }
+}
