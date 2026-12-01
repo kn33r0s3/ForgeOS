@@ -1,3 +1,17 @@
+## 2026-12-02 05:03 +0545 — M0–M9 exact-head recheck and independent Hami capability reproduction
+
+Run-start refs were verified through GitHub: ForgeOS `main` = `7c8899f9732efaeb2197102b09979f608db5a95f`, standalone Hami Media `main` = `a3a49565e2f3881eec0859edbd15def3fc482d5c`; both repositories expose only `main`.
+
+**LiveKit:** M0–M9 all NOT MEASURABLE. Stock CLI v2.19.4 commit `297b4ccad2b1e22ba87f33215decba06e266c3c0` was re-read. Its loadtester stores TrackID counters and consumes RTP through ReadRTP/SampleBuilder; stats.go has no SSRC-keyed RTCStats getter or render callback. Local patch and owner Mac remain inaccessible. Root Compose has no LiveKit service/profile. No Docker, room, RTP, render or capacity run occurred. Task 019 remains binding. The complete M0–M9 matrix and resumption point are in HANDOFF.
+
+**ForgeOS exact-head CI:** run [46694013038](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013038) failed only because commit `7c8899f` lacked the mandatory `[agent][task-id][gates]` prefix. The other code/test jobs passed. Secrets scan [46694013100](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013100) passed. Deployment verification [46694013034](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013034) failed at production-content fetch with HTTP 402; later protected checks were skipped. This run makes a documentation-only follow-up commit with the required prefix, preserving history.
+
+**Standalone Hami Media CI:** run [46634202707](https://github.com/kn33r0s3/hami-media/actions/runs/46634202707) installed FFmpeg 8.0.1-3ubuntu2 on Ubuntu 26.04, then both jobs failed at `TestClusterDWHIPFFmpegEncoderAttempt` with exit status 234 and `offers=0`. The test does not capture stderr; the cause is UNKNOWN. Do not repeat the stale missing-binary diagnosis, skip the test or call this a capacity result. Next: retain stderr and assert the exact FFmpeg muxer/encoder inventory.
+
+**Hami-wide capability:** reviewed commit `7c8899f` experiment artifacts and independently reproduced the high-entropy zlib selection logic with the same seeds/input size/repeat count on Python 3.13.5, Linux x86_64, zlib 1.3.1. Level 3 won 5/5 held-out cases; median speedup 1.063x; output size was about 0.000125% smaller. The repo's separate high-entropy result reports 1.099x and persisted replay 1.086x; its three-class experiment improves only 2/3 classes (median 1.013x). This is a narrow TEST capability, not neural-weight learning or production integration. The existing CAPABILITY_QUEUE records the evidence and limits.
+
+No code, deployment, production, source registry, UNKNOWN_MAP/projection, external contact, spend, publishing, ingestion or provider transmission. Verify Hami Runtime was not invoked or altered.
+
 ## 2026-12-01 05:00 +0545 — M0–M9 exact-head recheck; D95 official NAMP report
 
 All M0–M9 remain NOT MEASURABLE. Upstream LiveKit CLI v2.19.4 still lacks the required per-SSRC receiverStatsRecorder/getter and any presentation callback; the historical local patch is inaccessible on this runner, and Task 019 still prohibits Docker absent new owner authorization.

@@ -1,3 +1,56 @@
+## 2026-12-02 05:03 +0545 — LiveKit M0–M9 recheck; exact-head CI and Hami capability evidence
+
+Run-start ForgeOS `main` is exactly `7c8899f9732efaeb2197102b09979f608db5a95f` (only active branch: `main`). Standalone `kn33r0s3/hami-media` `main` is `a3a49565e2f3881eec0859edbd15def3fc482d5c` (only branch: `main`). ForgeOS `services/hami-media/main.go` is Pion code (blob `febd80788f4e55a190472ce878aff93585e09058`; Go 1.24.0; Pion WebRTC v4.2.26), not LiveKit. Root `docker-compose.yml` (blob `686d07028bf471ad2302843854783de46e135b3a`) has no LiveKit service/profile. These projects and their evidence must not be conflated.
+
+### M0–M9 status — no milestone transition
+
+| Milestone | Proposed target | Status | Last qualifying LiveKit evidence | Exact SHA / environment / raw evidence | Next action and blocker |
+|---|---:|---|---|---|---|
+| M0 | 1 publisher / 2 viewers; local RTP | NOT MEASURABLE | None. 2 Dec source inspection is not an RTP run; Task 017 compilation is only a historical Copilot report (16 Nov). | Local patched CLI SHA, config SHA and raw run path UNKNOWN. Owner Mac checkout inaccessible. Upstream CLI base: `297b4ccad2b1e22ba87f33215decba06e266c3c0`. | Read-only preflight of `/Users/nirojpaudyal/Downloads/livekit-cli`; no room until new explicit owner authorization for Docker. |
+| M1 | 1 publisher / 10 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M0 RTP and receiver correctness pass. |
+| M2 | 10 publishers / 50 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M1; verify multiple publishers and selective subscriptions. |
+| M3 | 50 publishers / 100 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M2; verify multi-track room behaviour. |
+| M4 | 100 publishers / 500 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M3; record per-subscriber fanout and resource limits. |
+| M5 | 500 publishers / 1,000 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M4; controlled high-concurrency run. |
+| M6 | 1,000 publishers / 2,000 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Only after M5; prove distributed ingest/viewer delivery separately. |
+| M7 | 3,000 publishers / 3,000 viewers | NOT MEASURABLE | None | No LiveKit run SHA, environment, duration or raw evidence. | Investigate a single-node room boundary; do not force all participants onto one node. |
+| M8 | 3,000+ publishers / 3,000+ viewers | NOT MEASURABLE | None | No LiveKit multi-room run SHA, environment or raw evidence. | Prove multiple physical rooms under one logical Hami event and selective subscription. |
+| M9 | 9,000 publishers / 10,000 viewers | NOT MEASURABLE | None | No LiveKit full-target run SHA, environment or raw evidence. | Full target remains unproven; no extrapolation from smaller or Pion runs. |
+
+For every row, test duration, actual publisher/subscriber/track counts, simultaneous subscriptions, region/network path, bitrate/resolution/frame rate, CPU/RSS/memory, packet loss/jitter/retransmission/feedback, capture-to-render p50/p95/p99/max, failures, reproducible command, raw evidence and independent verifier are UNKNOWN because no qualifying LiveKit run exists. The 19,000-participant target is one logical event with selective subscriptions, not 90 million simultaneous deliveries.
+
+### M0 source and measurement boundary
+
+Re-read stock LiveKit CLI v2.19.4 at commit `297b4ccad2b1e22ba87f33215decba06e266c3c0`. `pkg/loadtester/loadtester.go` blob `7c48317aa2fb2eeff43cae9547bfafe5aa00b50d` registers `onTrackSubscribed`, keys counters by TrackID, reads RTP through `TrackRemote.ReadRTP()` and SampleBuilder, and counts completed-frame packets. `pkg/loadtester/stats.go` blob `4e4a435b92bd78999ad49e19f35dbfea15bda0f9` retains track ID, kind, start time, packet/byte counters and drops. Stock upstream has no `receiverStatsRecorder`, `Get(ssrc)` retention, interval RTCStats deltas or actual decoder/presentation callback. This does not establish what the historical local patch contains; that checkout remains inaccessible.
+
+Historical/proposed M0 stack only: LiveKit server image v1.13.11, patched CLI v2.19.4, Go SDK v2.19.0, Go 1.27.4 darwin/arm64, and Compose profile `livekit-local`. These are not reverified on the owner Mac; the local patch/config SHA is unknown and the current ForgeOS root Compose has no LiveKit profile. Task 017's reported `GOFLAGS='-tags=portaudio_system' go build ./...` and `go vet ./pkg/loadtester/` pass remain historical compilation evidence only, not current-head independent reproduction or runtime proof.
+
+Capture-to-render remains NOT VERIFIED. It requires the same monotonic clock, source-frame capture before encoding, matching frame identity at actual presentation, and at least 300 rendered frames per subscriber over at least 60 seconds. Receiver or packet-arrival timestamps are not render timestamps. For RTP, each real subscriber SSRC must have a nonnil retained getter, increasing packet counts across at least five consecutive one-second intervals, advancing timestamps and no stale mapping; retain signed packet-loss deltas. No Docker command was run; Task 019's stop order remains binding.
+
+### Exact-head verification and separate CI blockers
+
+- ForgeOS CI [46694013038](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013038) on exact SHA `7c8899f` failed only `gate-checks`: commit `Add measured online compression learning proof` lacks the required `[agent][task-id][gates touched or none]` prefix. The other code/test jobs passed, including `hami-media-go`; secrets scan [46694013100](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013100) passed. Preserve history; no amend, reset or force-push. This run records a follow-up documentation-only commit with the required prefix; verify its new exact-head CI.
+- Independent production verification [46694013034](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013034) passed tests but failed at production-content fetch with HTTP 402; subsequent production-SHA and owner-cycle checks were skipped. Production health remains UNKNOWN. Do not bypass SSO or change deployment settings.
+- Standalone Hami Media CI [46634202707](https://github.com/kn33r0s3/hami-media/actions/runs/46634202707) failed both jobs at `TestClusterDWHIPFFmpegEncoderAttempt`. The workflow did install FFmpeg `8.0.1-3ubuntu2` from Ubuntu 26.04, but the process exited early with status 234 and `offers=0`. The existing test does not capture FFmpeg stderr, so the exact cause is UNKNOWN; the earlier “ffmpeg binary missing” diagnosis is stale. This is Pion/WHIP test-harness evidence, not LiveKit capacity. Next: capture stderr, print exact FFmpeg version, assert `whip` muxer and `libx264` encoder availability, then fix the observed failure; do not skip the test.
+
+### Hami-wide capability evidence increment
+
+ForgeOS commit `7c8899f` adds `experiments/machine_learning_proof/`: online selection of a zlib compression level from measured trials, a persisted policy and fresh-input evaluation. The narrow high-entropy proof records level 3, 5/5 held-out wins, median 1.099x; its separate persisted-policy replay records 5/5 and median 1.086x. The separate three-class experiment is weaker: held-out results improve 2/3 classes, with repetitive input slower (0.966x), mixed near parity (1.013x) and incompressible faster (1.087x), median 1.013x.
+
+Independent reproduction of the high-entropy benchmark logic on this run's Python environment (Python 3.13.5, Linux x86_64, zlib 1.3.1; same 8 MB inputs, levels, seeds and seven-repeat medians) selected level 3 and was faster on 5/5 held-out inputs, median 1.063x, with output size about 0.000125% smaller. This reproduced the benchmark logic, not the repository script's file-writing or persisted-policy loading path. It is TEST evidence for one workload class, not neural-weight learning, general intelligence, always-on monitoring, production integration or improved FFmpeg/WebRTC performance.
+
+The recently referenced `docs/hami-evolution-v2.md` was not found in either checked public `main` tree (ForgeOS or standalone Hami Media). This does not establish whether it exists in an owner-local checkout; do not recreate it or infer its contents from absence in GitHub.
+
+### Next actions and boundaries
+
+1. Owner-host read-only preflight of the local patched LiveKit CLI: exact HEAD/dirty tree, local patch/build, recorder registration, per-real-SSRC getter lifetime, PeerConnection/SSRC association, cleanup and flags.
+2. Do not run Docker or direct anyone to run Docker without new explicit owner authorization. No LiveKit Cloud, premium or paid infrastructure.
+3. After authorization, prove M0 RTP per subscriber SSRC for at least five consecutive one-second intervals; then separately implement/verify actual presentation timing and the 300-frame/60-second capture-to-render gate.
+4. Diagnose standalone Hami Media's FFmpeg exit 234 by retaining stderr and checking muxer/encoder capabilities; do not conflate it with LiveKit.
+5. Continue D95 forest-carbon BSP/LEAF evidence work and other Hami discovery independently. No new D-number or UNKNOWN_MAP/projection edit until the canonical sync path is available and checked.
+
+No code, runtime, deployment, source registry, UNKNOWN_MAP/projection, external contact, spend, publishing, ingestion, provider transmission or production action occurred in this run. Verify Hami Runtime was not invoked or changed.
+
 ## 2026-12-01 05:18 +0545 — forest-carbon programme reconciliation
 
 Run-start main bfef6f3f30bcbb7b27657f8b6bffd75da762f58c; only branch main. Exact-head CI 46535839192 passed 11/11; secrets 46535839096 passed; deploy verification 46535839107 failed HTTP 402 at production-content fetch. Production health UNKNOWN.

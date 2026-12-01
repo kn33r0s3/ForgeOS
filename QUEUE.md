@@ -1,3 +1,13 @@
+## 2026-12-02 05:03 +0545 — preserve LiveKit M0 priority; resolve current verification blockers
+
+1. **P0 — LiveKit M0 owner-host preflight, read-only:** inspect `/Users/nirojpaudyal/Downloads/livekit-cli` exact HEAD/dirty tree/local patch/build, `receiverStatsRecorder` registration, `Get(ssrc)` retention, real subscriber PeerConnection/SSRC association, cleanup and flags. This runner cannot access the Mac checkout. No Docker until new explicit owner authorization.
+2. **P0 — M0 measurement:** after explicit local-room authorization, prove real RTP and five consecutive one-second per-SSRC packet/timestamp increases for both viewers; then separately add an actual presentation callback, matched frame IDs and at least 300 rendered frames/subscriber over at least 60 seconds. No receiver-only latency claim.
+3. **P0 — ForgeOS commit gate:** exact SHA `7c8899f` failed only because its commit message lacks the required prefix. Preserve history; no amend/force-push. This run's documentation follow-up uses `[agent][hami-m0-m9-tracker][none]`; verify exact-head CI and secrets scan afterwards. Production verifier HTTP 402 remains separate.
+4. **P0 — standalone Hami Media CI:** run 46634202707 installed FFmpeg 8.0.1-3ubuntu2, but `TestClusterDWHIPFFmpegEncoderAttempt` exited 234 before an offer. Existing test drops FFmpeg stderr. Capture stderr and verify the actual `whip` muxer and `libx264` encoder before fixing; do not skip the test. This is not LiveKit evidence.
+5. **P1 — D95 forest-carbon benefit access:** obtain the official BSP Operational Plan approved 2083/04/08 and current LEAF BSP/amendments; verify smallholder aggregation/direct-cash rules, controlling publication dates and current application windows. Keep national FRL/GCF, FCPF 13-district TAL and LEAF 36-district scopes separate. Manual-only; no contact, application or ingestion.
+6. Continue other Hami discovery domains independently. No LiveKit experiment gates the mission. No new D-number or UNKNOWN_MAP/projection edit until the canonical sync is run and checked.
+
+
 ## 2026-12-01 05:00 +0545 — preserve M0 priority; resolve exact blockers
 
 1. **P0 — LiveKit M0 owner-host preflight, read-only:** inspect `/Users/nirojpaudyal/Downloads/livekit-cli` exact HEAD/dirty tree/local patch/build, `receiverStatsRecorder` registration, `Get(ssrc)` retention, real subscriber PeerConnection/SSRC association, cleanup and flags. This runner cannot access the Mac checkout. No Docker until new explicit owner authorization.

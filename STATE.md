@@ -1,3 +1,15 @@
+## 2026-12-02 05:03 +0545 — current state after LiveKit and capability recheck
+
+Run-start ForgeOS `main`: `7c8899f9732efaeb2197102b09979f608db5a95f` (only branch `main`). Standalone `kn33r0s3/hami-media` `main`: `a3a49565e2f3881eec0859edbd15def3fc482d5c`. Current ForgeOS Pion media code is not the LiveKit baseline; root Compose has no LiveKit service/profile.
+
+**LiveKit M0–M9:** all remain NOT MEASURABLE. Stock CLI v2.19.4 at `297b4ccad2b1e22ba87f33215decba06e266c3c0` has TrackID/RTP counters only, no per-SSRC RTCStats recorder/getter and no actual render callback. Local patched CLI on the owner Mac remains inaccessible. No LiveKit room or capture-to-render run occurred. Task 019's no-Docker stop order remains binding. Full per-milestone status and evidence contract are in the current HANDOFF entry.
+
+**Verification:** ForgeOS exact-head CI [46694013038](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013038) failed only the commit-message prefix gate; all other code/test jobs passed. Secrets scan [46694013100](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013100) passed. Independent deployment verifier [46694013034](https://github.com/kn33r0s3/ForgeOS/actions/runs/46694013034) failed at production-content fetch with HTTP 402; production health UNKNOWN. Standalone Hami Media CI [46634202707](https://github.com/kn33r0s3/hami-media/actions/runs/46634202707) still fails its FFmpeg WHIP test after installing FFmpeg 8.0.1; process exits 234 before an offer, and stderr is not captured.
+
+**Hami-wide capability:** the new online zlib policy-selection experiment has a narrow high-entropy result (repo-reported 5/5, median 1.099x) and a separate three-class result of 2/3 improved. This run independently reproduced the high-entropy selection logic: level 3, 5/5 held-out wins, median 1.063x on Python 3.13.5/Linux x86_64/zlib 1.3.1. It is not a neural model or production capability. The existing capability ledger now records the exact scope and limits.
+
+No code or production changes, Docker, LiveKit Cloud, paid infrastructure, source ingestion, provider transmission, contact, spend or publishing. Verify Hami Runtime remains separate and untouched.
+
 ## 2026-12-01 05:18 +0545 — forest-carbon discovery
 
 Run-start main SHA bfef6f3f30bcbb7b27657f8b6bffd75da762f58c; only branch main. Exact-head CI 46535839192 passed 11/11; secrets 46535839096 passed; deploy verification 46535839107 failed at production-content fetch with HTTP 402. Production health UNKNOWN.
