@@ -1,3 +1,15 @@
+## 2026-12-04 04:41 +0545 — Nepal power-market capability and source-time correction
+
+ForgeOS main at run start: `a53f7ef1a1362499dcb985c9fd74232cb00acbeb`; only active branch: `main`. Latest verified ForgeOS checks remain from exact head a53f7ef (CI 11/11 passed; secret scan passed; independent deployment verifier failed on HTTP 402; Vercel status checks: Hami success, forge-os failure). No new commit/deployment or live production check in this run.
+
+**New discovery:** ERC FY2082/83 report (published Bhadra 2083) gives NEA-attributed annual exports ~3.877bn kWh/NPR29.32bn and imports ~1.15bn kWh/NPR10.56bn, net trade surplus NPR18.76bn. It records the open-access directive 2082 as issued, while describing supporting balancing/settlement and related instruments as in draft/stakeholder-feedback stages at report time. Current December status is UNKNOWN.
+
+**Winter import correction:** 350 MW IEX approval reported 17 Nov is not the whole import plan. PIB 14 Sep separately approved up to 600 MW Dhalkebar + 54 MW Tanakpur through 31 Dec, with Jan review in Dec. NEA's 28 Sep plan was reported as 1,154 MW (600+54+350+150 RTC). The 150 RTC permission and total simultaneous deliverability are UNKNOWN. Previous run's apparent 350 vs 450–500 MW gap was an incomplete comparison, not a demonstrated shortfall.
+
+**Data gap:** NEA Transmission Directorate page last updated 3 Dec still renders daily operational reports only through Jan 2025. NEA homepage energy panel has no explicit effective observation time; its 0 import / 14,954 export / 49,114 MWh total demand must remain an untimed dashboard observation, not a current daily balance.
+
+**Capability:** time- and corridor-aware reconciliation of import/export permission → physical transfer capacity → schedule → metered energy → balancing → settlement. Reuse six primitives and Signal/Evidence provenance; no new architecture. All sources manual-only / NOT CLEARED. Source-time normalization hazard remains queued; no code, registry, UNKNOWN_MAP, or projection edit. No external action.
+
 ## 2026-12-02 05:30 +0545 — production persistence blocker and D96 evidence update
 
 Run-start ForgeOS main: d019f76e7a1af58815e38b89ea9291599ab869f7 (only branch main). Standalone hami-media main: a3a49565e2f3881eec0859edbd15def3fc482d5c (only branch main).

@@ -59,3 +59,22 @@
 
 **Next rung:** verify an already-provisioned owner-approved PostgreSQL endpoint; otherwise obtain explicit owner approval before provisioning/spend. After authorization, configure both web/API database paths, migrate, then verify health readiness, auth, personal-context writes across distinct serverless instances and scheduled intelligence. Do not treat HTTP 200 alone as ready. This blocks dependent production persistence, not unrelated Hami-wide work.
 
+
+
+## Candidate — Nepal cross-border electricity trade and open-access settlement reconciliation
+
+**State:** RESEARCH ONLY. No build, source ingestion, provider transmission, dispatch advice, market participation, external contact or publication authorized.
+
+**Need evidenced:** ERC's FY2082/83 annual report (published Bhadra 2083) reports NEA-attributed annual exports ~3.877bn kWh / NPR29.32bn and imports ~1.15bn kWh / NPR10.56bn, with reported net trade surplus NPR18.76bn. The report says the transmission/distribution open-access directive 2082 was issued; supporting grievance, balancing and settlement instruments were in draft/stakeholder-feedback stages at report time. It says grid connection, metering, energy accounting, balancing and settlement are needed for effective open access. Current December 2026 implementation status is UNKNOWN.
+
+**Winter approval reconciliation:** PIB 14 Sep approved up to 600MW through Muzaffarpur–Dhalkebar 400kV and 54MW through Tanakpur–Mahendranagar 132kV for 18h/day through 31 Dec, with January quantum to be reviewed in Dec. NEA-attributed 17 Nov reporting describes an additional 350MW IEX approval across four 132kV corridors for up to 17h/day with 05:00–08:00 and 17:00–21:00 exclusions. NEA's 28 Sep plan was reported as 1,154MW: 600+54+350+150MW RTC. The 150MW RTC basis, signed approval letters, overlap/time alignment, available transfer capacity and simultaneous deliverability are not established. The 350MW permission is one component, not the total import envelope; do not repeat the previous incomplete 350-versus-450/500 comparison as a demonstrated shortfall.
+
+**Consequences and affected entities:** NEA, ERC, CEA/Indian Ministry of Power, IEX, transmission operators, IPPs, private traders, large consumers and electricity users. Market access requires more than permission: corridor/time-specific transfer capability, schedules, meters, energy accounting, balancing, settlement and dispute handling. The regulator's report establishes a staged capability programme, not an actual participant exclusion, failed settlement or coordination failure.
+
+**Reusable capability:** reconcile ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION across approval validity and time windows, corridor, transfer capability, schedules, metered flow, imbalance, settlement and disputes. Reuse existing Signal/Evidence provenance and WorldSourceDocument; no new primitive/model/table/collector.
+
+**Data and source limits:** NEA's Transmission Directorate page last updated 3 Dec still renders daily operational reports only through 2081/09/27 (11 Jan 2025). This is a visible index freshness issue, not proof no newer data exist elsewhere. NEA homepage's energy dashboard showed 0 MWh import, 14,954 MWh export and 49,114 MWh total demand without an observation cutoff; do not treat as dated operational evidence. The September 600+54 and November 350 permissions have different channels, lines and time windows; a simple sum does not prove simultaneous availability. The 150MW RTC leg remains unverified.
+
+**Source rights:** ERC, PIB, Radio Nepal, NEA pages/PDFs remain manual-citation-only / NOT CLEARED for automated collection, source-body retention, Signal/Evidence ingestion or provider transmission. Exact robots, terms, allowed fields, redirects, retention and licence scope were not reviewed. No registration or collection was performed.
+
+**Next lawful step:** inspect signed CEA approvals and December review; obtain current open-access, balancing/settlement instruments and dated NEA operational/metering data; preserve source publication, effective interval, page update and retrieval separately. No operational action or external request.

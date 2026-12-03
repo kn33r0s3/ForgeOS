@@ -2259,3 +2259,17 @@ No source body was ingested, no provider received these materials, no external c
 - Standalone hami-media exact CI 46634202707 fails both jobs at TestClusterDWHIPFFmpegEncoderAttempt (FFmpeg exit 234, offers=0); stderr is not captured. Other checks pass, and local TURN relay publisher/viewer pairs succeeded within the same loopback job; no remote NAT proof. Not LiveKit evidence.
 - No code, source registry, UNKNOWN_MAP/projection, production config/data, contact, spend, publishing, application or source ingestion changed. Hami-wide discovery continues independently of LiveKit M0 or any single experiment.
 
+
+## 2026-12-04 04:41 +0545 — Nepal seasonal power-trade reconciliation and ERC open-access capability
+
+Run-start ForgeOS main `a53f7ef1a1362499dcb985c9fd74232cb00acbeb`; only branch `main`. Re-read canonical continuity and discovery instructions, exact-head source seams, recent history and available exact-head checks.
+
+New official primary source: ERC FY2082/83 annual report (published Bhadra 2083), https://erc.gov.np/erc-notice-file/Notices-202610091136159416.pdf. It reports NEA-attributed annual exports ~3.877bn kWh / NPR29.32bn, imports ~1.15bn kWh / NPR10.56bn, net surplus NPR18.76bn. It records the open-access directive 2082 and supporting balancing/settlement instruments at draft/stakeholder-feedback stage at report time. Current status unknown.
+
+Corrected prior comparison: PIB 14 Sep 2026 separately announced up to 600MW via Muzaffarpur–Dhalkebar 400kV and 54MW via Tanakpur–Mahendranagar 132kV through 31 Dec, 18h/day, with Jan volume review in Dec. NEA-attributed 17 Nov reports describe a further 350MW IEX permission over 132kV state links for up to 17h/day. NEA's 28 Sep plan was reported as 1,154MW = 600+54+350+150 RTC. 150 RTC approval and total concurrent deliverability are unverified. The previous run's 350MW versus 450–500MW apparent gap was incomplete and not evidence of shortage.
+
+NEA Transmission Directorate page last updated 3 Dec renders daily operational reports only through 2081/09/27 (11 Jan 2025). The NEA homepage panel has no observation cutoff; do not interpret its 0 import / 14,954 export / 49,114 MWh total demand as a current daily balance. This is an observed publication/index and metadata limitation, not proof data are absent elsewhere.
+
+Existing seam inspected: Signal/Evidence published_at, retrieved_at, provenance; BaseCollector.normalize and ObserverEngine can backfill missing published_at from retrieval timestamp. Existing queued source-time fix remains; no code edit because source edit gate remains binding. No new D-number because canonical sync/projection is not authorized this run. All sources manual-only / NOT CLEARED; no ingestion, provider transmission, contact, operational advice, spending or publishing.
+
+Verification on current a53f7ef: ForgeOS CI 46774206101 passed all 11 jobs; secret scan 46774205916 passed; deploy verifier 46774205929 failed HTTP 402; Vercel Hami check success and Vercel forge-os check failure. No new exact-head validation because no code commit.
