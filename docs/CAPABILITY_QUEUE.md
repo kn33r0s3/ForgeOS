@@ -78,3 +78,21 @@
 **Source rights:** ERC, PIB, Radio Nepal, NEA pages/PDFs remain manual-citation-only / NOT CLEARED for automated collection, source-body retention, Signal/Evidence ingestion or provider transmission. Exact robots, terms, allowed fields, redirects, retention and licence scope were not reviewed. No registration or collection was performed.
 
 **Next lawful step:** inspect signed CEA approvals and December review; obtain current open-access, balancing/settlement instruments and dated NEA operational/metering data; preserve source publication, effective interval, page update and retrieval separately. No operational action or external request.
+
+
+
+## Evidence increment — Nepal beneficiary and service-record reconciliation (D93, 2026-12-05)
+
+State: RESEARCH ONLY. No beneficiary data, source registration, ingestion, provider transmission, external contact or public action.
+
+Evidence: NDRRMA official index lists Gorkha–Budhigandaki report #3 (page date 14 Oct; report body states 13 Oct 22:00) and #4 (page date 16 Oct; title says as of 16 Oct 10:00). The PDFs remain unread. UN Nepal/OCHA SitRep 12 (30 Oct, covering both Rasuwa–Bhotekoshi and Budhi Gandaki) records a 14–15 Oct, 52 km joint mission and explicitly reports beneficiary-verification difficulty compounded by information-sharing gaps between municipalities and district authorities. It also records continuing access constraints, resettlement complexity on land acquired for Budhi Gandaki Hydropower, and river-course changes. NRCS Bulletins 02/03 (14/17 Oct) report household-level and infrastructure observations with different cutoffs/methods not reconciled here.
+
+Important source-time issue: UN SitRep 12 cites NDRRMA report #3 as “12 October”; NDRRMA's official #3 page/body says 13 October 2026, 22:00. This is a documented citation-date mismatch, not yet a demonstrated source revision or error. Preserve page publication/listing date, report sequence, body-declared cutoff, secondary citation date and retrieval time separately.
+
+Consequence and capability: beneficiary eligibility and recovery planning can be delayed when municipal/district records are not shared or verified consistently. Candidate reusable capability: reconcile ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION across beneficiary/service records with stable identity only where lawful, geography, household/person unit, authority, eligibility/verification state, service date, source cutoff, supersession and explicit UNKNOWN conflicts. Reuse existing Signal/Evidence and identity/provenance seams. No new table, primitive, collector or duplicate ledger.
+
+Existing seam: Signal already stores canonical URL, publication/retrieval timestamps, provenance, collection status and supersession. ObserverEngine currently assigns published_at from metadata.published_at or metadata.timestamp, while retrieval time uses metadata.retrieved_at or metadata.timestamp; a generic timestamp can therefore be copied into publication time. research_evidence_assessment compares publication date to retrieval time. Trace the full normalization → validation → Evidence writer → serializer path before any schema change.
+
+Rights: NDRRMA, UN and NRCS source-specific robots/terms, retention and provider-use scopes were not reviewed; manual citation only / NOT CLEARED for automated collection, body persistence or provider transmission. No personal beneficiary records accessed.
+
+Next: retrieve and inspect official #3/#4 PDFs and compare body cutoffs/revisions with UN/NRCS accounts; review public verification forms/data dictionaries and exact source rights before any collection. No D-number or UNKNOWN_MAP projection edit was made.

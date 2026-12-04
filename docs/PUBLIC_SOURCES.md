@@ -1240,3 +1240,13 @@ Public visibility or a readable PDF does not authorize automated collection, ret
 - OnlineKhabar, 28 Sep 2026, NEA-attributed winter plan: https://english.onlinekhabar.com/nepal-import-electricity-winter.html . Reports 1,154MW planned imports = 600+54+350+150MW RTC, 1,218MW domestic generation and 2,272MW winter peak forecast; these are NEA-attributed plan/forecast, not actual flow or fully verified approvals. The 150MW RTC basis remains UNKNOWN.
 - NEA Transmission Directorate operational reports index: https://transd.nea.org.np/en/category/daily-operational-reports-1 ; page retrieved 4 Dec, last-updated timestamp 3 Dec, rendered latest daily report 2081/09/27 (11 Jan 2025). Index observation only; no claim that newer records do not exist elsewhere. NEA homepage dashboard has no explicit effective observation cutoff and is not used as current operational evidence.
 - Rights: no exact robots/terms/reuse/field/retention/redirect review completed for these sources. Manual reading/citation only; NOT CLEARED for automated collection, persistence or provider transmission. No source registration or ingestion performed.
+
+
+
+## 2026-12-05 — D93 NDRRMA/UN/NRCS sources (manual-only; NOT CLEARED)
+
+- NDRRMA Gorkha–Budhigandaki Situation Report #3: https://ndrrma.gov.np/en/situation-report/467 (page date 14 Oct 2026; report body states 13 Oct 2026 22:00). Nepali listing: https://ndrrma.gov.np/np/situation-report/466 . PDF body not retrieved/read in this run.
+- NDRRMA Gorkha–Budhigandaki Situation Report #4: https://ndrrma.gov.np/np/situation-report/468 (page date 16 Oct 2026; title says as of 16 Oct 2026 10:00). PDF body not retrieved/read.
+- UN Nepal/OCHA Situation Report No. 12, 30 Oct 2026: https://nepal.un.org/sites/default/files/2026-11/Nepal%20Rasuwa-Bhotekoshi%20Flood%20%26%20Budhi%20Gandaki%20Flood_Situation%20Report%20No.%2012.docx.pdf . Manually read relevant Budhi Gandaki pages. It combines the distinct Rasuwa 26 Aug and Budhi Gandaki 11 Oct events; its national/17-municipality aggregates must not be attributed to Gorkha alone. It cites NDRRMA #3 as 12 Oct while NDRRMA page/body says 13 Oct 22:00; unresolved metadata mismatch.
+- Nepal Red Cross Society Gorkha Bulletin 02, 14 Oct: https://nrcs.org/resources/news-and-events/gorkha-sitrep2/ ; Bulletin 03, 17 Oct: https://nrcs.org/resources/news-and-events/gorkha-sitrep3/ . Household and infrastructure claims are partner reports with unaligned cutoffs/methods.
+- Exact robots/terms, reuse, retention, redirects and provider-transmission scope were not reviewed for these source targets. Manual factual citation only; NOT CLEARED for automated collection, source-body persistence, Signal/Evidence ingestion or provider transmission. No source registration or collection occurred.

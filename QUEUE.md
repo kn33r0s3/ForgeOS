@@ -1818,3 +1818,13 @@ The 2026-10-11 single-instance integrity audit has now been spot-checked against
 - No external contact/message, intake/outbound activation, payment/money action, paid infrastructure, credential or permission change occurred.
 - Next: re-resolve main and finish exact-head CI/verifier for `12173967…`; after natural 05:45 and 11:45 NPT runs, correlate authorized invocation evidence with a persisted CycleRun, trigger, final status, stage outcomes, and read-after-write. Retry ordinary health GETs from working DNS; Vercel access only through normal authorized consent. Any new continuity commit needs its own exact-head gates.
 ## Current continuation — 2026-11-19 16:02 NPT — send deadline corrected; ICE loss narrowed
+
+
+
+## 2026-12-05 — D93 beneficiary verification and source-time reconciliation (research only)
+
+1. Locate and inspect the official NDRRMA Gorkha–Budhigandaki #3/#4 PDFs. Current index metadata: #3 page 14 Oct / body cutoff 13 Oct 22:00; #4 page 16 Oct / cutoff 16 Oct 10:00. PDFs not yet read.
+2. Resolve the #3 date mismatch: UN Nepal/OCHA SitRep 12 (30 Oct) cites NDRRMA #3 as “12 October”; NDRRMA official #3 page/body says 13 Oct 22:00. Compare the actual PDFs/version metadata before calling it a correction or error.
+3. Examine only public beneficiary-verification forms/data dictionaries and official aggregate status outputs to understand authority, household/person units, eligibility state, verification, service date, supersession and source cutoff. Do not access individual beneficiary data or contact agencies.
+4. Reuse Signal/Evidence provenance and existing identity/relations. Trace normalization → ObserverEngine → Evidence writers/serializers before any code proposal. Preserve source publication, effective cutoff, page update and retrieval separately; do not backfill publication with retrieval.
+5. NDRRMA/UN/NRCS pages remain manual-only / NOT CLEARED for automated collection, body persistence or provider transmission until exact source rights are reviewed. No source registration, external contact, advice, action or spend.
