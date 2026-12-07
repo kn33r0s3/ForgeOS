@@ -5477,3 +5477,34 @@ Affected entities include Gorkha municipalities/wards, affected households, NDRR
 3. Trace the existing normalization → validation → Evidence writer → serializer path before proposing any source-time change. Keep the existing safety block binding.
 
 No individual eligibility decision, coverage-gap claim, operational failure, source registration or beneficiary-level linkage is established by this run.
+
+## 2026-12-08 — Nepal forest-carbon benefit-access implementation update (D95; public-source research only)
+
+Run-start ForgeOS main: 705bc77f5530c1c9d75fcb0616c6fb63f675f7b8; only active branch: main. This is a documentation-only increment. No source registration, ingestion, provider transmission, application, contact, publishing, spend or beneficiary-level data access.
+
+### New official implementation evidence
+
+- The REDD Implementation Centre (now branded Carbon Management and Red Forestry Centre on its site) currently lists three separate notices dated 17 Bhadra 2083: investment-plan/proposal submissions for (1) private forest development and promotion, (2) community/partnership/leasehold forest groups, and (3) targeted groups. Exact pages: https://redd.gov.np/content/255/notice20830517-3/ ; https://redd.gov.np/content/254/notice20830517-2/ ; https://redd.gov.np/content/253/notice20830517-1/ . The index and pages establish that the notices exist and their displayed dates/categories; the accessible page text did not expose the notice body/attachments. Application deadline, eligibility detail, geography, required evidence, award amounts, status and whether proposals are still accepted are UNKNOWN.
+- The official circular index lists “Forest Development Fund (carbon emission reduction) Programme 2083 approved” on 17 Bhadra 2083 at 17:24. The guidelines index lists a Terai Arc Landscape ER programme benefit-sharing-plan implementation procedure 2083 on 15 Bhadra 2083 at 13:43, and a Forest Development Fund carbon ER programme implementation procedure 2083 on 5 Bhadra 2083 at 15:18. These are distinct listed instruments; their bodies were not retrievable in the browser text and their exact applicability to each of the three notices is UNKNOWN. Index URLs: https://redd.gov.np/category/circular/ ; https://redd.gov.np/category/guidelines-and-procedures/?page=1 .
+- The REDD Safeguard Information System's Indicator B5.1 page summarizes Forest Regulation 2022 Rule 115 as 10% to FDF, 80% to forest management authorities/user groups, 5% to private forest owners and 5% to forest-dependent households outside groups; it also describes consultation, FPIC and approval-plan requirements under Rules 107(7–8). This is an official portal summary, not a substitute for checking the controlling gazetted Nepali text before applying the allocation to an individual programme: https://sis.redd.gov.np/sis/address-indicator?slug=315 .
+
+### Separate carbon-finance tracks — do not conflate
+
+- FCPF/Terai Arc: the FCPF Nepal country page lists an updated final Benefit Sharing Plan dated October 2025, an ERPA amendment dated December 2025, and a second ER Monitoring Report dated July 2026 explicitly labelled “GHG accounting only (pending verification)”: https://www.forestcarbonpartnership.org/country/nepal . World Bank reported Nepal's first FCPF payment as US$9.4m for approximately 1.88m tCO2e on 14 Nov 2025; the FCPF Annual Report 2026 independently lists Nepal at US$9.4m among payments received. This does not prove a second verified payment or current beneficiary-level disbursement: https://www.worldbank.org/en/news/press-release/2025/11/16/nepal-receives-9-4-million-for-forest-carbon-credits-under-the-forest-carbon-partnership-facility ; https://documents1.worldbank.org/curated/en/099150110302631181/pdf/IDU-d7d64f41-b031-4358-a0dc-1147388bf0da.pdf .
+- LEAF: UN-REDD reports a separate ERPA signed 23 Jan 2026 for up to 4m verified emission reductions across Gandaki, Bagmati and Lumbini, with estimated value up to US$55m: https://www.un-redd.org/post/turning-point-jurisdictional-redd-nepal . The 17 Bhadra 2083 notices are not proven to be LEAF applications; do not attribute their applicants, geography or money to LEAF without the notice bodies and controlling BSP.
+
+### Consequence, affected entities and capability
+
+Potentially affected entities include private forest owners, community/partnership/leasehold forest groups, targeted/forest-dependent households, municipalities, REDD IC, FDF governance bodies and the relevant ER programme authorities. The practical challenge is translating multiple programme-specific instruments into a defensible path from right-holder and tenure → eligible programme/geography → approved proposal and FPIC/safeguards → verified emission-reduction basis → approved benefit allocation → actual delivery. The current public evidence establishes new proposal channels and implementation instruments, not actual applications, approvals, payments, exclusion, elite capture or coordination failure.
+
+Reusable capability remains the existing D95 candidate: reconcile programme, jurisdiction, rule/BSP version, right-holder category, proposal window, evidence, consent/safeguards, approval, allocation and delivered benefit using ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION and existing Signal/Evidence/WorldSourceDocument seams. Do not add a model, table, collector, primitive or parallel ledger. No personal land/beneficiary data is needed for the next research rung.
+
+### Source and code boundaries
+
+REDD IC, its circular/guideline pages, SIS, World Bank/FCPF and UN-REDD pages were manually inspected/cited only. Exact robots/terms, reuse, retention, redirect and provider-use permissions were not reviewed; all remain NOT CLEARED for automated collection, body persistence or provider transmission. The notice pages' accessible text did not expose their underlying PDF/body; no deadline or eligibility interpretation is made. Existing source-time normalization issue remains queued; no source-edit safety block was bypassed and no code was changed.
+
+Next lawful evidence: retrieve the actual three notice attachments and the two 2083 procedures; compare them against the current FCPF BSP/ERPA amendment and the LEAF BSP/ERPA; verify current proposal-window status, governing geography and beneficiary categories; inspect the controlling gazetted Rule 115/107 text. Keep each instrument's publication date, effective date, programme period and retrieval time distinct.
+
+### Exact-head verification
+
+At run start, exact SHA 705bc77f5530c1c9d75fcb0616c6fb63f675f7b8 had ForgeOS CI run 47715081308 SUCCESS (11 jobs), secret scan 47715081239 SUCCESS. Independent deploy verifier 47715081238 FAILED at “Fetch production content”: curl returned HTTP 402; all subsequent production precondition/probe steps were skipped. CI and secret-scan success do not establish production readiness. No deployment or runtime mutation was performed.

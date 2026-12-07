@@ -2319,3 +2319,15 @@ Affected entities include Gorkha municipalities/wards, affected households, NDRR
 3. Trace the existing normalization → validation → Evidence writer → serializer path before proposing any source-time change. Keep the existing safety block binding.
 
 No individual eligibility decision, coverage-gap claim, operational failure, source registration or beneficiary-level linkage is established by this run.
+
+## 2026-12-08 05:28 +0545 — D95 forest-carbon implementation discovery
+
+Run-start ForgeOS main 705bc77f5530c1c9d75fcb0616c6fb63f675f7b8; one active branch main. Reviewed current continuity charter/state/queue/unknown map/capability queue/log/discovery-loop, exact-head source registry/planner/evidence assessment/models, and current workflows. Exact-head CI 47715081308 passed all 11 jobs; secret scan 47715081239 passed; deploy verifier 47715081238 failed at production-content fetch with HTTP 402, protected probes skipped.
+
+New manual public evidence: REDD IC site lists three proposal notices dated 17 Bhadra 2083 for private forest development, community/partnership/leasehold groups and targeted groups. Circular index lists FDF carbon ER programme 2083 approval dated 17 Bhadra; guidelines index lists Terai Arc benefit-sharing procedure (15 Bhadra) and FDF carbon ER implementation procedure (5 Bhadra). Underlying notice/procedure bodies not exposed in browser text, so deadline, detailed eligibility, current window, geography and award values remain UNKNOWN.
+
+REDD SIS Indicator B5.1 summarizes Rules 107/115 (FPIC/consultation/approval; 10/80/5/5 benefit shares), pending primary gazetted-text verification. FCPF track: Oct 2025 updated final BSP, Dec 2025 ERPA amendment, July 2026 second monitoring report GHG-only/pending verification; World Bank/FCPF report first US$9.4m payment for ~1.88m tCO2e in Nov 2025. LEAF is separate: UN-REDD reports Jan 23 2026 ERPA up to 4m ERs / estimated US$55m across Gandaki, Bagmati, Lumbini. Do not map FDF proposal notices to LEAF absent notice bodies.
+
+Consequence: multiple distinct right-holder categories and programme mechanisms must be reconciled through tenure, geography, rules/BSP, proposal, FPIC/safeguards, verification, allocation and actual benefit delivery. This strengthens existing D95 candidate only; no new primitive, table, collector, D-number or UNKNOWN_MAP edit. No beneficiary-level evidence, application, contact, source registration or provider transmission.
+
+Exact URLs and limits are recorded in HANDOFF/STATE/CAPABILITY_QUEUE. All sources manual-citation-only / NOT CLEARED. Existing source-time normalization hazard remains queued; no code edits or safety-block bypass. Main continuity docs updated in this single commit.

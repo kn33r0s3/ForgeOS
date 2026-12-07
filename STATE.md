@@ -2856,3 +2856,19 @@ Affected entities include Gorkha municipalities/wards, affected households, NDRR
 3. Trace the existing normalization → validation → Evidence writer → serializer path before proposing any source-time change. Keep the existing safety block binding.
 
 No individual eligibility decision, coverage-gap claim, operational failure, source registration or beneficiary-level linkage is established by this run.
+
+## 2026-12-08 05:28 +0545 — Nepal forest-carbon benefit-access implementation update
+
+ForgeOS main at run start: 705bc77f5530c1c9d75fcb0616c6fb63f675f7b8; only branch main. Documentation-only discovery update; no code, source registry, ingestion, deployment or external action.
+
+REDD IC's current official site lists three proposal/investment-plan notices dated 17 Bhadra 2083 for private forest development, community/partnership/leasehold forest groups, and targeted groups. Its circular index lists FDF carbon-emission-reduction programme 2083 approval on 17 Bhadra 2083; guidelines index lists a Terai Arc ER benefit-sharing implementation procedure (15 Bhadra) and an FDF carbon ER implementation procedure (5 Bhadra). Notice bodies/attachments and procedure bodies were not exposed in accessible page text. Deadlines, eligibility details, geography, current window status and award/payment amounts remain UNKNOWN.
+
+REDD Safeguard Information System Indicator B5.1 summarizes Forest Regulation 2022 Rule 115 as 10% FDF / 80% forest authorities or user groups / 5% private forest owners / 5% forest-dependent households outside groups, and notes consultation/FPIC/approval requirements under Rules 107(7–8). Treat this as portal summary pending controlling gazetted-text inspection.
+
+Keep the three finance tracks separate: FCPF/Terai Arc has an updated final BSP listed October 2025, ERPA amendment December 2025 and July 2026 second monitoring report marked GHG accounting only/pending verification; World Bank and FCPF Annual Report 2026 report the first US$9.4m payment for ~1.88m tCO2e in Nov 2025. LEAF is a separate Jan 23 2026 ERPA up to 4m verified ERs / estimated US$55m across Gandaki, Bagmati and Lumbini. The new FDF notices are not proven to be LEAF application calls.
+
+Capability: existing D95 programme-aware benefit-access reconciliation. Affected right-holders/groups, private owners, targeted households, municipalities, FDF and programme authorities. Need trace rights/tenure → programme/geography → eligibility and proposal → consent/safeguards → verified results → approved allocation → actual delivery. No application, exclusion, payment or coordination failure is established.
+
+Sources remain manual-only / NOT CLEARED for automated collection, body retention or provider transmission. No beneficiary data or contact. Existing source-time normalization issue remains queued; no bypass or code edit.
+
+Exact-head checks for 705bc77f5530c1c9d75fcb0616c6fb63f675f7b8: CI 47715081308 SUCCESS (11 jobs), secret scan 47715081239 SUCCESS; deploy verifier 47715081238 FAILED at production content fetch (HTTP 402), with protected probes skipped. Production readiness remains unverified.

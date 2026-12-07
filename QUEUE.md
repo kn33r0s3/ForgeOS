@@ -1,3 +1,8 @@
+
+
+## 2026-12-08 — D95 forest-carbon benefit access: new implementation evidence
+
+P1 / RESEARCH ONLY. REDD IC lists three proposal notices dated 17 Bhadra 2083 for private forest owners/development, community/partnership/leasehold groups, and targeted groups. Its indexes list FDF carbon ER Programme 2083 approval (17 Bhadra), Terai Arc benefit-sharing implementation procedure (15 Bhadra), and FDF implementation procedure (5 Bhadra). Notice/procedure bodies were not accessible; deadline, eligibility, current acceptance status, geography and award amounts remain UNKNOWN. Retrieve exact attachments, compare against the October 2025 FCPF BSP/December 2025 ERPA amendment and separate LEAF ERPA/BSP, and inspect gazetted Rules 107/115. No source registration, application, contact or personal data.
 ## 2026-12-04 04:41 +0545 — add Nepal power-market reconciliation as independent research
 
 1. **P1 — Nepal electricity-market capability, RESEARCH ONLY:** reconcile the ERC FY2082/83 annual trade aggregates and open-access implementation instruments with NEA/India import permissions, corridor/time windows, NEA winter plan, operational flows, meter accounting, balancing and settlement. The 350 MW IEX permission is one component, not the whole winter import envelope; 14 Sep PIB separately approved up to 600 MW Dhalkebar + 54 MW Tanakpur through 31 Dec, and NEA's 28 Sep plan was reported as 1,154 MW (600+54+350+150 RTC). The 150 RTC leg and total simultaneous deliverability remain UNKNOWN. Do not call a shortfall from comparing 350 MW with 450–500 MW.
