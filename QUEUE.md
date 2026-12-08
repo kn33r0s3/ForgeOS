@@ -1,5 +1,15 @@
 
 
+## Current queue — 2026-12-09 — D109/D110 cash access (parallel discovery)
+
+1. **P1 — Verify provider-specific appointed-representative lists.** NRB Directive 2082 requires monthly public lists. Khalti's official FAQ now confirms a provider-level cash-in/cash-out service claim; its linked location list is inaccessible. eSewa's latest tariff update says Cash Out is disabled from 19 Aug 2026; its older annual report is historical only. Obtain current official list bodies, their dates and service fields without contacting providers or publishing a directory.
+2. **P1 — Preserve the channel distinction.** Wallet representative cash-out, cash-in, merchant QR, P2P, ATM and bank withdrawal are separate. NRB Asoj indicators show PSP-agent/ATM/branchless counts lower year-on-year while QR volume grows and ATM withdrawals decline; national aggregates do not establish local cash access or agent closures.
+3. **P1 — Resolve service-time and source rights.** Keep directive publication/consolidation/effective dates, provider tariff update, representative-list date and retrieval time separate. NRB/eSewa/Khalti remain manual-only / NOT CLEARED for automated collection, persistence or provider transmission. No source registration or provider contact.
+4. **Parallel tracks continue:** D93 recovery/RMIS, D95 forest-carbon, D96 grid connections, media reliability and other Hami-wide discovery remain independent. No single experiment gates Hami's mission.
+5. **Exact-head status at run start:** ForgeOS CI and secrets scan passed for `fb60a05f7953d684ffcf835170b7dd0be1960940`; independent deploy verifier failed at production-content fetch (HTTP 402). Vercel Hami check success; forge-os account blocked. Do not claim production health.
+
+
+
 ## 2026-12-08 — D95 forest-carbon benefit access: new implementation evidence
 
 P1 / RESEARCH ONLY. REDD IC lists three proposal notices dated 17 Bhadra 2083 for private forest owners/development, community/partnership/leasehold groups, and targeted groups. Its indexes list FDF carbon ER Programme 2083 approval (17 Bhadra), Terai Arc benefit-sharing implementation procedure (15 Bhadra), and FDF implementation procedure (5 Bhadra). Notice/procedure bodies were not accessible; deadline, eligibility, current acceptance status, geography and award amounts remain UNKNOWN. Retrieve exact attachments, compare against the October 2025 FCPF BSP/December 2025 ERPA amendment and separate LEAF ERPA/BSP, and inspect gazetted Rules 107/115. No source registration, application, contact or personal data.
