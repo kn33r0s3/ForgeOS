@@ -161,3 +161,16 @@ Affected entities include Gorkha municipalities/wards, affected households, NDRR
 3. Trace the existing normalization → validation → Evidence writer → serializer path before proposing any source-time change. Keep the existing safety block binding.
 
 No individual eligibility decision, coverage-gap claim, operational failure, source registration or beneficiary-level linkage is established by this run.
+
+## Candidate — D109/D110 provider-aware wallet cash access and representative coverage
+
+**State:** RESEARCH ONLY. Provider-level public claims exist; actual local availability and firsthand demand remain UNKNOWN.
+
+**Need evidenced:** NRB Directive 2082 distinguishes cash deposits and cash withdrawals through PSP-appointed official representatives, sets separate daily/monthly limits, requires monthly public representative lists, separate merchant/representative records and prohibits sub-agents. NRB Asoj 2083 aggregate indicators show a year-on-year decline in PSP agents, ATMs and branchless centres while QR volume/value increased; these are national counts, not proof of local service loss. Khalti's FAQ explicitly claims Sewa Kendra cash-in and cash-out. eSewa's newer tariff page says Cash Out is disabled.
+
+**Reusable capability:** reconcile PSP → appointed representative → allowed service (cash-in/cash-out) → location → effective date → limits/fees → observed availability, while keeping merchant QR, P2P, ATM and bank withdrawal distinct. Preserve source publication/update, service-effective date and retrieval separately. Use ENTITY / RELATION / EVENT / EVIDENCE / CAPABILITY / ACTION and existing Signal/Evidence/WorldSourceDocument seams only.
+
+**Open evidence gates:** retrieve exact current monthly Khalti and eSewa authorized-representative lists; validate list date, location, appointment status and cash-out service scope; resolve the inaccessible Khalti location redirect; obtain comparable historical NRB counts only with definitions intact. No individual agent or customer data is required for this next rung.
+
+**Rights/action boundary:** NRB/eSewa/Khalti remain manual-citation-only / NOT CLEARED for automated collection, body persistence or provider transmission. No contact, published directory, payment, spend or service activation. D109/D110 remain UNKNOWN for local cash availability, agent activity and float.
+
